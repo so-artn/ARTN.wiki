@@ -85,7 +85,7 @@ is a failure to communicate with the camera.  To cure this:
 * ps aux | grep azcam 
 on bigpop,
 * sudo kill -9 <PID>
-* sudo rts2-camd-azcam3 -i -a 10.30.1.10:2402 -n 10.30.1.2 --wheeldev W0 --focdev F0 --debug
+* ```sudo rts2-camd-azcam3 -i -a 10.30.1.10:2402 -n 10.30.1.2 --wheeldev W0 --focdev F0 --debug```
   (this is in ~rts2obs/resetcam, you don't have permission to sudo that script, but you can copy/paste from it)
 * start rts2-mon again and restart the queue. 
 
@@ -117,7 +117,7 @@ We had it remove objects when done, so if you run out of objects it will wind up
 at the eastmost one, even if low, and may repeat it or hang out, rather than 
 doing something like repeating objects that are higher up.
 
-To stop things cleanly:
+### To stop things cleanly:
 
 ```
 rts2-queue --queue plan --clear
@@ -150,7 +150,10 @@ I also have not figured out the BIG61(1m,0) offset syntax. I tried varying
 the 1m to get the standard stars on both halves of the chip, but it didn't 
 behave as I expected.
 
-To add a target, you run
+### To add a target
+
+You can manually add a target by running these commands.  See the make_newobs.py script for how to make a table of targets  and desired exposures, and run that script to add them all.
+
 ```
 rts2-newtarget 
   ; [type stuff including RA, Dec, name, id]
