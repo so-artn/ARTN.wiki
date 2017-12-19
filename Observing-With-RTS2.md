@@ -158,6 +158,7 @@ rts-target -c <camera> -s "your script here" <queue_id>
   ; [to make an observing script for an existing target]
 rts2-queue --queue plan <queue_id>    
   ; [to add the target to queue named "plan"]
+```
 
 Example: How to add a standard star to the queue:
 
