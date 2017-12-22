@@ -53,7 +53,7 @@ Bring up the control/monitor panel with:
 * Esc to leave the top line menu
 
 
-**Note**: There is now a [https://github.com/bjweiner/ARTN/blob/master/scripts/rts2-startup.py](startup script) in this repo that will set the following variables for you. 
+**Note**: There is now a [startup script](https://github.com/bjweiner/ARTN/blob/master/scripts/rts2-startup.py) in this repo that will set the following variables for you. 
 variables to check:
 * SEL:
    * queue_only true
