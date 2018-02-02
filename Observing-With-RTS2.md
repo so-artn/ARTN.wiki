@@ -44,6 +44,8 @@ Three icons have been created to help with rts2 startup, and should be clicked o
 * Kill RTS2 -- Makes sure that there are no zombie RTS2's around.
 * Shell on Bigpop -- This logs you into bigpop, then:
    * then type (no password should be needed): sudo service rts2 start
+* RTS2 Dataserver.  The username and password should be saved for you.
+   * Press Good Start button.
 
 <!---
 on gerard as bigobs:
