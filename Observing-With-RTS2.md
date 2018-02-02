@@ -52,8 +52,7 @@ Answer y to the question about populating.
 type rts2-queue to check what is in the queue
 
 Bring up the control/monitor panel with:
-```rts2-mon
-```
+`rts2-mon`
 * TAB to switch between panels
 * up and down arrows to move between lines
 * left and right arrows scroll the panel left/right
