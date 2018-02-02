@@ -39,6 +39,11 @@ On bigobs, start:
 After you have done that, you need to start galilserver.  Do not click on the dataserver or fw-gui icons. We have a special rts2 dataserver, that you start as follows.
 -->
 
+Three icons have been created to help with rts2 startup, and should be clicked on in this order:
+* RTS2 Dataserver -- This will directly start up the RTS2 dataserver
+* 
+
+
 on gerard as bigobs:
 * ipython -i dataserver.py
  
