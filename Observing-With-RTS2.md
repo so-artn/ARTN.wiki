@@ -16,7 +16,7 @@ On bigobs, start:
 * from sky view window, telescope > INDI panel
 * set telescope & dome communication, enable telescope
 
-After you have done that, you need to start galilserver.  Do not start dataserver or fw-gui.
+After you have done that, you need to start galilserver.  Do not click on the dataserver or fw-gui icons. We have a special rts2 dataserver, that you start as follows.
 
 
 on gerard as bigobs:
