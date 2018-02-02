@@ -16,46 +16,21 @@ Double click on these icons:
      * Expand “FOCUS-NG-INDI”
      * Focus Control ⇒ Connection ⇒ On
 
+On AZCAM computer, double click Start Mont4K.  It is essential to do this before starting RTS2.
 
-
-
-<!--- ### Normal startup: 
-### For normal startup (before RTS2 stuff) go [here](http://lavinia.as.arizona.edu/~tscopewiki/doku.php? id=kuiper:m4k_operators_notes) and do "Start of Normal Night Observing" and "Starting TCSng" sections. 
-
-### But here is the gist
-
-
-
-On bigobs, start:
-* galilserver
-* filter wheel gui (optional)
-* paddle (optional)
-* INDI server
-* xephem
-* from xephem > view > sky view
-* from sky view window, telescope > INDI panel
-* set telescope & dome communication, enable telescope
-
-After you have done that, you need to start galilserver.  Do not click on the dataserver or fw-gui icons. We have a special rts2 dataserver, that you start as follows.
--->
 
 Three icons have been created to help with rts2 startup, and should be clicked on in this order:
 * RTS2 Dataserver -- This will directly start up the RTS2 dataserver
 * Kill RTS2 -- Makes sure that there are no zombie RTS2's around.
 * Shell on Bigpop -- This logs you into bigpop, then:
    * then type (no password should be needed): sudo service rts2 start
-* RTS2 Dataserver.  The username and password should be saved for you.
+* RTS2 Web App.  The username and password should be saved for you.
    * Press Good Start button.
 
-<!---
-on gerard as bigobs:
-* ipython -i dataserver.py
- -->
 
 if this works right, it should allow the data files to be written
 on gerard and pop up a ds9 that displays each image as it is taken.
 
-on AZCAM computer, double click Start Mont4K
 
 ### RTS2 stuff:
 
