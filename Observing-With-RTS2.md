@@ -1,7 +1,7 @@
 Observing with RTS2 - Oct 2017
 
 ### Normal startup: 
-
+# For normal startup (before RTS2 stuff) go [here](http://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=kuiper:m4k_operators_notes)
 On bigobs, start:
 * galilserver
 * filter wheel gui (optional)
