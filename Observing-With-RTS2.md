@@ -1,9 +1,14 @@
 Observing with RTS2 - Oct 2017
 
+On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
+
+
+
 ### Normal startup: 
 ### For normal startup (before RTS2 stuff) go [here](http://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=kuiper:m4k_operators_notes) and do "Start of Normal Night Observing" and "Starting TCSng" sections. 
 
 ### But here is the gist
+
 
 
 On bigobs, start:
