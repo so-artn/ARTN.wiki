@@ -16,6 +16,9 @@ On bigobs, start:
 * from sky view window, telescope > INDI panel
 * set telescope & dome communication, enable telescope
 
+After you have done that, you need to start galilserver.  Do not start dataserver or fw-gui.
+
+
 on gerard as bigobs:
 * ipython -i dataserver.py
  
