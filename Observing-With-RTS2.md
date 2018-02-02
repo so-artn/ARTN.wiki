@@ -2,6 +2,21 @@ Observing with RTS2 - Oct 2017
 
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
 
+Double click on these icons:
+* galilserver
+* Safe Telescope Buttons
+* INDI server
+* xephem -- has been mostly set up as we want it, but do the following:
+  * Click “Telescope” in Sky View window and select INDI panel and do the following:
+     * Expand “TCS-NG-INDI”
+     * Telemetry ⇒ Connection ⇒ On
+     * Actions ⇒ Enable: this enables the telescope, and allows the focus and dome modules to update, as well as allows you to use the paddle on the bottom of the scope.
+     * Expand “Dome-NG-INDI”
+     * Dome Control ⇒ Connection ⇒ On
+     * Expand “FOCUS-NG-INDI”
+     * Focus Control ⇒ Connection ⇒ On
+
+
 
 
 ### Normal startup: 
