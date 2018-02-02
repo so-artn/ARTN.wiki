@@ -19,8 +19,8 @@ Double click on these icons:
 
 
 
-### Normal startup: 
-### For normal startup (before RTS2 stuff) go [here](http://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=kuiper:m4k_operators_notes) and do "Start of Normal Night Observing" and "Starting TCSng" sections. 
+<!--- ### Normal startup: 
+### For normal startup (before RTS2 stuff) go [here](http://lavinia.as.arizona.edu/~tscopewiki/doku.php? id=kuiper:m4k_operators_notes) and do "Start of Normal Night Observing" and "Starting TCSng" sections. 
 
 ### But here is the gist
 
@@ -37,7 +37,7 @@ On bigobs, start:
 * set telescope & dome communication, enable telescope
 
 After you have done that, you need to start galilserver.  Do not click on the dataserver or fw-gui icons. We have a special rts2 dataserver, that you start as follows.
-
+-->
 
 on gerard as bigobs:
 * ipython -i dataserver.py
