@@ -18,6 +18,7 @@ On bigobs, start:
 
 After you have done that, you need to start galilserver.  Do not click on the dataserver or fw-gui icons. We have a special rts2 dataserver, that you start as follows.
 
+log into rts2obs@bigpop (ssh from gerard, same pwd as bigobs).  use ssh -Y rts2obs@bigpop
 
 on gerard as bigobs:
 * ipython -i dataserver.py
@@ -28,8 +29,6 @@ on gerard and pop up a ds9 that displays each image as it is taken.
 on AZCAM computer, double click Start Mont4K
 
 ### RTS2 stuff:
-
-log into rts2obs@bigpop (ssh from gerard, same pwd as bigobs)
 
 ```
 sudo service rts2 start
