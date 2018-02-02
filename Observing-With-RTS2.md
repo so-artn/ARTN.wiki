@@ -41,12 +41,14 @@ After you have done that, you need to start galilserver.  Do not click on the da
 
 Three icons have been created to help with rts2 startup, and should be clicked on in this order:
 * RTS2 Dataserver -- This will directly start up the RTS2 dataserver
-* 
+* Kill RTS2 -- Makes sure that there are no zombie RTS2's around.
+* Shell on Bigpop -- This logs you into bigpop, then:
+   * then type (no password should be needed): sudo service rts2 start
 
-
+<!---
 on gerard as bigobs:
 * ipython -i dataserver.py
- 
+ -->
 
 if this works right, it should allow the data files to be written
 on gerard and pop up a ds9 that displays each image as it is taken.
