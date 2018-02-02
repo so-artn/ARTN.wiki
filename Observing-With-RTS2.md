@@ -20,25 +20,16 @@ On AZCAM computer, double click Start Mont4K.  It is essential to do this before
 
 
 Three icons have been created to help with rts2 startup, and should be clicked on in this order:
-* RTS2 Dataserver -- This will directly start up the RTS2 dataserver
+* RTS2 Dataserver -- This will directly start up the RTS2 dataserver.  If this works right, it should allow the data files to be written on gerard and pop up a ds9 that displays each image as it is taken.
 * Kill RTS2 -- Makes sure that there are no zombie RTS2's around.
 * Shell on Bigpop -- This logs you into bigpop, then:
    * then type (no password should be needed): sudo service rts2 start
 * RTS2 Web App.  The username and password should be saved for you.
-   * Press Good Start button.
+   * Press Good Start button.  Note that this sets dome_auto to true, and the dome may start moving.
 
-
-if this works right, it should allow the data files to be written
-on gerard and pop up a ds9 that displays each image as it is taken.
-
-
-### RTS2 stuff:
-
-log into rts2obs@bigpop (ssh from gerard, same pwd as bigobs).  use ssh -Y rts2obs@bigpop
-
+### RTS2 stuff -- Some useful commands to run and get a queue setup on the 'Shell on Bigpop' window you started above.
 
 ```
-sudo service rts2 start
 rts2-queue  ; to check what's in each queue; "plan" is the default queue
 rts2-queue --queue plan --clear   ; will clear it.
 
@@ -55,7 +46,7 @@ python read_superlotis.py
 Answer y to the question about populating.
 type rts2-queue to check what is in the queue
 
-Bring up the control/monitor panel with:
+Some useful commands for
 `rts2-mon`
 * TAB to switch between panels
 * up and down arrows to move between lines
@@ -63,19 +54,6 @@ Bring up the control/monitor panel with:
 * in the upper right panel, hit Enter to edit a line/variable
 * F9 to get access to the top line menu 
 * Esc to leave the top line menu
-
-
-**Note**: There is now a [startup script](https://github.com/bjweiner/ARTN/blob/master/scripts/rts2-startup.py) in this repo that will set the following variables for you. 
-variables to check:
-* SEL:
-   * queue_only true
-   * selector_enabled true
-   * plan_queing WESTEAST or HIGHEST, etc; choose something logical. FIFO and CIRCULAR will be confusing
-* C0:
-   * scriprep 0  to keep it from repeating 
-* EXEC:
-   * auto_loop false
-   * default_auto_loop false
 
 Note: there was something funny about the display in the SEL tab. There are
 a couple of lines toward the bottom that wrap around and throw off the display 
