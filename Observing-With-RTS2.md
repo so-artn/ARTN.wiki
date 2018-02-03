@@ -129,22 +129,7 @@ of it waking up and moving things!  Make sure to follow the `End of Night' proce
 
 
 
-* rts2-targetinfo <queue_id> 
-will print info about the target including the script that tells how
-many exposures, what filter, etc.
 
-The filter numbers correspond to the order in FW GUI but are 0-based.
-
-It should be possible to change the focus in script with focpos but
-this did weird things when we tried - it didn't go to the right 
-values and the values reported in the rts2-mon log seemed to be two
-different ones per setting.  Also, to make autofocusing easier,
-it would be very nice to write telescope focus into a FITS header field
-for each image.
-
-I also have not figured out the BIG61(1m,0) offset syntax. I tried varying
-the 1m to get the standard stars on both halves of the chip, but it didn't 
-behave as I expected.
 
 ### To add a target
 
