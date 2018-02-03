@@ -109,7 +109,7 @@ We had it remove objects when done, so if you run out of objects it will wind up
 at the eastmost one, even if low, and may repeat it or hang out, rather than 
 doing something like repeating objects that are higher up.
 
-### To stop things cleanly:
+### To stop things cleanly (also useful for end of night):
 
 ```
 rts2-queue --queue plan --clear
@@ -122,8 +122,12 @@ While in rts2-mon, you can select the BIG61 pane and type "park" to
 stow the telescope and dome.  Or you can quit and stop RTS2 and 
 stow them from the INDI panel.
 Finally, disable the telescope from the INDI panel.  
-Make sure you quit RTS2 and disable the telescope so there's no chance
-of it waking up and moving things!
+Make sure you quit RTS2 (use the Kill RTS2 button) and disable the telescope so there's no chance
+of it waking up and moving things!  Make sure to follow the `End of Night' procedure [here](http://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=kuiper:m4k_operators_notes#end_of_normal_night_of_observing).
+
+
+
+
 
 * rts2-targetinfo <queue_id> 
 will print info about the target including the script that tells how
