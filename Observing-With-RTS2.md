@@ -1,4 +1,4 @@
-Observing with RTS2 - Oct 2017
+Updated as of February 4, 2018
 
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
 
@@ -125,7 +125,7 @@ Finally, disable the telescope from the INDI panel.
 Make sure you quit RTS2 (use the Kill RTS2 button) and disable the telescope so there's no chance
 of it waking up and moving things!  Make sure to follow the `End of Night' procedure [here](http://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=kuiper:m4k_operators_notes#end_of_normal_night_of_observing).
 
-
+Also, please remember to log off of as rts2obs on gerard, so that the next normal user of the 61" is not totally confused!
 
 
 
