@@ -1,5 +1,7 @@
 Updated as of February 4, 2018
 
+Please try to have the setup process done long before the start of twilight so that flat fields can potentially be taken.
+
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
 
 Double click on these icons:
