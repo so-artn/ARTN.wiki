@@ -48,6 +48,8 @@ python read_superlotis.py
 Answer y to the question about populating.
 type rts2-queue to check what is in the queue
 
+To generate a list of targets and RTS2 scripts for them from a simple text file, see the make_newobs.py script at [https://github.com/bjweiner/ARTN/blob/master/scripts/make_newobs.py](https://github.com/bjweiner/ARTN/blob/master/scripts/make_newobs.py)
+
 Some useful commands for
 `rts2-mon`
 * TAB to switch between panels
@@ -135,7 +137,7 @@ Also, please remember to log off of as rts2obs on gerard, so that the next norma
 
 ### To add a target
 
-You can manually add a target by running these commands.  See the make_newobs.py script for how to make a table of targets  and desired exposures, and run that script to add them all.
+You can manually add a target by running these commands.  See the make_newobs.py script for how to make a table of targets  and desired exposures, and run that script to add them all.  That script is at [https://github.com/bjweiner/ARTN/blob/master/scripts/make_newobs.py](https://github.com/bjweiner/ARTN/blob/master/scripts/make_newobs.py)
 
 ```
 rts2-newtarget 
