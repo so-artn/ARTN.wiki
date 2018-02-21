@@ -18,7 +18,7 @@ Double click on these icons:
      * Expand “FOCUS-NG-INDI”
      * Focus Control ⇒ Connection ⇒ On
 
-On AZCAM computer, double click Start Mont4K.  Check the Instrument tab, and make sure the 'Enable Instrument' button is clicked.  Also, under Telescope, 'Enable Telescope'. It is essential to do this before starting RTS2.
+On AZCAM computer, double click Start Mont4K.  Check the Instrument tab, and make sure the 'Enable Instrument' button is clicked.  Also, under Telescope, 'Enable Telescope'. It is essential to do this before starting RTS2. Clicking the Enable Instrument and Telescope buttons tells AzCam to write important keywords (filter, telescope RA/Dec, etc) into the image header.
 
 
 Three icons have been created to help with rts2 startup, and should be clicked on in this order:
