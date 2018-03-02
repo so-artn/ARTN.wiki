@@ -23,12 +23,13 @@ Double click on these icons:
 On AZCAM computer (bigccd), double click StartMont4KRTS2 icon -- this is the special RTS2 instance of Azcam and please only use this.  Check the Instrument tab, and make sure the 'Enable Instrument' button is clicked.  Also, under Telescope, 'Enable Telescope'. It is essential to do this before starting RTS2. Clicking the Enable Instrument and Telescope buttons tells AzCam to write important keywords (filter, telescope RA/Dec, etc) into the image header.
 
 Now move back to gerard and your rts2 login there.
-Three icons have been created to help with rts2 startup, and should be clicked on in this order:
+Four icons have been created to help with rts2 startup, and should be clicked on in this order:
 * RTS2 Dataserver -- This will directly start up the RTS2 dataserver.  If this works right, it should allow the data files to be written on gerard and pop up a ds9 that displays each image as it is taken.
 * Kill RTS2 -- Makes sure that there are no zombie RTS2's around.
 * Shell on Bigpop -- This logs you into bigpop, then:
    * then type (no password should be needed): sudo service rts2 start
    * the filter wheel gets read here and so you should wait for it.
+* rts2-mon -- this will start an instance of rts2.  
 * RTS2 Web App.  The username and password should be saved for you.
    * Press Good Start button.  Note that this sets dome_auto to true, and the dome may start moving.
 
