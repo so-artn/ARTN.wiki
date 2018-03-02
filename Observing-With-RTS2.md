@@ -28,6 +28,7 @@ Three icons have been created to help with rts2 startup, and should be clicked o
 * Kill RTS2 -- Makes sure that there are no zombie RTS2's around.
 * Shell on Bigpop -- This logs you into bigpop, then:
    * then type (no password should be needed): sudo service rts2 start
+   * the filter wheel gets read here and so you should wait for it.
 * RTS2 Web App.  The username and password should be saved for you.
    * Press Good Start button.  Note that this sets dome_auto to true, and the dome may start moving.
 
