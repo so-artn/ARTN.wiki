@@ -1,4 +1,4 @@
-Updated as of February 4, 2018
+Updated as of March 1, 2018
 
 Please try to have the setup process done long before the start of twilight so that flat fields can potentially be taken.
 
