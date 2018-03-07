@@ -124,7 +124,7 @@ doing something like repeating objects that are higher up.
 rts2-queue --queue plan --clear
 in rts2-mon, States > Off, answer yes
 in rts2-mon, System > Exit
-sudo service rts2 stop.
+sudo service rts2 stop
 ```
 
 While in rts2-mon, you can select the BIG61 pane and type "park" to
