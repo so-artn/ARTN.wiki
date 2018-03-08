@@ -134,8 +134,8 @@ Finally, disable the telescope from the INDI panel.
 Make sure you quit RTS2 (use the Kill RTS2 button) and disable the telescope so there's no chance
 of it waking up and moving things!  Make sure to follow the `End of Night' procedure [here](http://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=kuiper:m4k_operators_notes#end_of_normal_night_of_observing).
 
-Also, please remember to log off of as rts2obs on gerard, so that the next normal user of the 61" is not totally confused!
-
+### End of RTS2 Run
+At the end of the RTS2 run we need to log off the rts2obs account on gerrard and restart bigpop. To restart bigpop simply go to the web page [here](http://bigpop/power/reboot) and click the button.
 
 
 
