@@ -1,6 +1,6 @@
 Updated as of March 1, 2018
 
-Please try to have the setup process done long before the start of twilight so that flat fields can potentially be taken.
+Please try to have the setup process done roughly 40 min before the start of twilight so that flat fields can potentially be taken.
 
 If it is the beginning of the night, follow the instructions here:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=61_tcs_ng_operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.
 
