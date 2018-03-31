@@ -32,6 +32,7 @@ Four icons have been created to help with rts2 startup, and should be clicked on
    * the filter wheel gets read here and so you should wait for it.
 * rts2-mon -- this will start an instance of rts2.  
 * RTS2 Web App.  The username and password should be saved for you.
+   * Wait until the biases and flats are done.
    * Press Good Start button.  Note that this sets dome_auto to true, and the dome may start moving.
 
 ### RTS2 stuff -- Some useful commands to run and get a queue setup on the 'Shell on Bigpop' window you started above.
