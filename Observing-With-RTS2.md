@@ -157,7 +157,7 @@ At the end of the RTS2 run we need to log off the rts2obs account on gerrard and
 
 ### Observing script definitions
 
-You can define a new target with `rts2-newtarget` (see below for syntax).  Then, the observing script for a target can be defined by editing a JSON file. See https://github.com/bjweiner/ARTN/wiki/Defining-an-RTS2-observing-script-for-a-target
+You can define a new target with `rts2-newtarget` (see below for syntax).  Then, the observing script for a target can be defined by editing a JSON file. See [Observing script definitions](https://github.com/bjweiner/ARTN/wiki/Defining-an-RTS2-observing-script-for-a-target)
 
 ### To manually add a target
 
