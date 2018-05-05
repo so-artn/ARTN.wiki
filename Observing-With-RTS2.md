@@ -1,4 +1,4 @@
-Updated as of March 1, 2018
+Updated as of May 4, 2018
 
 Please try to have the setup process done roughly 40 min before the start of twilight so that flat fields can potentially be taken.
 
@@ -78,6 +78,11 @@ a couple of lines toward the bottom that wrap around and throw off the display
 of where your cursor is vs what variable you are editing.  This affected
 "plan_queing". If in doubt, the line of descriptive text and the variable 
 choices offered when you hit ENTER are correct when the cursor position is not.
+
+### Focusing
+Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
+check focus in the conventional way (take several images stepping the focus control with the
+INDI panel and find the best one). Then restart RTS2 control of the telescope.
 
 ### To start night-time observing:
 * If you don't already have rts2 running from evening calibrations: F9 to top menu, move over to States, select On, answer Yes to question. This will move the telescope!
