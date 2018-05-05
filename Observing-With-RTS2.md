@@ -132,6 +132,11 @@ We had it remove objects when done, so if you run out of objects it will wind up
 at the eastmost one, even if low, and may repeat it or hang out, rather than 
 doing something like repeating objects that are higher up.
 
+If you want to interrupt an object and skip to the next object, e.g. there is a problem, or the
+object is getting to too large airmass, etc, you can use rts2-mon > F9 > States > Off to turn rts2 off,
+and then turn it back on again. It will go to the object at the top of the queue, which is the next 
+object. 
+
 ### To stop things cleanly (also useful for end of night):
 
 If you turn rts2-mon off (hit F9, select States > OFF in top menu) at morning twilight, that will prevent it from taking morning flats.
