@@ -26,4 +26,4 @@ Copy an existing file to get the format right. It's a json file, which is a seri
 
 This defines an observation that will take 2x 300sec exposures in the R filter and will be re-queued after an interval of 100 seconds.
 
-If you screw up the formatting of one of these files, RTS2 will emit error messages in rts2-mon and may stop. If it stops and doesn't restart, try putting rts2-mon on standby, clearing the queue, repopulating it, and activating it again in rts2-mon.
+If you screw up the formatting of one of these files (for example missing quotes, or missing comma at end of line), RTS2 will emit error messages in rts2-mon and may stop. If it stops and doesn't restart, try putting rts2-mon on standby, clearing the queue, repopulating it, and activating it again in rts2-mon.
