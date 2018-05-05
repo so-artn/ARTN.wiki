@@ -10,4 +10,4 @@ Ephemerides for minor planets can be found at https://minorplanetcenter.net, for
 
 and we think that you need the fields shown in the first example, but have not yet tested what happens if you paste the whole line in.
 
-Currently it appears that rts2 is acquiring the object in RA,Dec at beginning of each exposure. This means that it may be pointing correctly at the object in each exposure, but the individual exposures themselves will be trailed - it's not applying bias rates to the tracking. This is under test.
+Currently it appears that rts2 is acquiring the object in RA,Dec at beginning of each exposure and passing the correct RA, Dec to TCS. This means that it is pointing correctly at the object in each exposure, but the individual exposures themselves will be trailed - it's not applying bias rates to the tracking. This is under test.
