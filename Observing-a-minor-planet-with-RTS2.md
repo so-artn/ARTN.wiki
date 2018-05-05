@@ -5,7 +5,7 @@ To observe a minor planet, make a new target by running rts2-newtarget. When it 
 `00021    7.35  0.11 K183N 240.62102  249.91805   80.87133    3.06377  0.1640975  0.25933042   2.4353819  0 MPO445254  4448  71 1866-2018 0.39 M-v 38h MPCLINUX   0000     (21) Lutetia            20180425`
 
 Then type 's' at the prompt to save it, hit return to let rts2 choose a new target id, and give it a name, eg "Lutetia". To set the filters, exposure, etc, create a file in bigpop:~rts2obs/.rts2scripts named Lutetia.json (try copying one of the existing json files to see the format).  To add the object to the queue, as for any other target, run: 
-`rts2-queue --queue plan _target-id_`
+`rts2-queue --queue plan <target-id>`
 (where _target-id_ is the number that RTS2 assigned, like 1201).
 
 Ephemerides for minor planets can be found at https://minorplanetcenter.net . For example https://minorplanetcenter.net/iau/Ephemerides/Bright/2018/index.html for bright asteroids, or https://minorplanetcenter.net/iau/MPEph/MPEph.html to search for an ephemeris by name of object (choose "MPC 1-line" in the output format selector at bottom of that page).
