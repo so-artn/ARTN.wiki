@@ -155,8 +155,11 @@ At the end of the RTS2 run we need to log off the rts2obs account on gerrard and
 
 
 
+### Observing script definitions
 
-### To add a target
+You can define a new target with `rts2-newtarget` (see below for syntax).  Then, the observing script for a target can be defined by editing a JSON file. See https://github.com/bjweiner/ARTN/wiki/Defining-an-RTS2-observing-script-for-a-target
+
+### To manually add a target
 
 You can manually add a target by running these commands.  See the make_newobs.py script for how to make a table of targets  and desired exposures, and run that script to add them all.  That script is at [https://github.com/bjweiner/ARTN/blob/master/scripts/make_newobs.py](https://github.com/bjweiner/ARTN/blob/master/scripts/make_newobs.py)
 
