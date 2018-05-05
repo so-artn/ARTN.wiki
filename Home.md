@@ -1,6 +1,6 @@
 Welcome to the ARTN wiki!
 
-
+For observing information, start here: [Observing with RTS2](https://github.com/bjweiner/ARTN/wiki/Observing-With-RTS2)
 
 Useful links:
 
