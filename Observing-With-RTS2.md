@@ -2,7 +2,7 @@ Updated as of March 1, 2018
 
 Please try to have the setup process done roughly 40 min before the start of twilight so that flat fields can potentially be taken.
 
-If it is the beginning of the night, follow the instructions here:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=61_tcs_ng_operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.
+If it is the beginning of the night, follow the instructions here to open the telescope:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=61_tcs_ng_operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.
 
 
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
@@ -34,6 +34,14 @@ Four icons have been created to help with rts2 startup, and should be clicked on
 * RTS2 Web App.  The username and password should be saved for you.
    * Wait until the biases and flats are done.
    * Press Good Start button.  Note that this sets dome_auto to true, and the dome may start moving.
+
+### To start calibrations:
+* 30 minutes before flats will start (see below), you should have the dome and telescope open and ready, but rts2-mon should not have control of the telescope while you are in the dome.
+* Run rts2-mon to start an instance of rts2
+* Select SEL in the left window, then scroll through variables in the right window. Look for "flat_beginning." This will show the time that it will start taking evening flats and a countdown to the time. (Note that "flat_ending" is the time it will start morning flats, not the time that evening flats will end.)
+* It can take darks before the start of flats, and also after flats finish (?)
+* To activate rts2 control of the telescope: F9 to top menu, move over to States, select On, answer Yes to question. This will move the telescope!  So you do this AFTER you have opened dome and mirror covers, but BEFORE the flat_beginning time.
+* From the control room, watch the telescope on the video screen as it starts flats. You can then turn the video camera off.
 
 ### RTS2 stuff -- Some useful commands to run and get a queue setup on the 'Shell on Bigpop' window you started above.
 
@@ -71,8 +79,8 @@ of where your cursor is vs what variable you are editing.  This affected
 "plan_queing". If in doubt, the line of descriptive text and the variable 
 choices offered when you hit ENTER are correct when the cursor position is not.
 
-### To start observing:
-* F9 to top menu, move over to States, select On, answer Yes to question. This will move the telescope!
+### To start night-time observing:
+* If you don't already have rts2 running from evening calibrations: F9 to top menu, move over to States, select On, answer Yes to question. This will move the telescope!
 
 If you leave rts2-mon on the EXEC page it will show the current and next
 target queue_id and name (eg 1026 and sn2017gup), and the observation start
@@ -120,6 +128,8 @@ at the eastmost one, even if low, and may repeat it or hang out, rather than
 doing something like repeating objects that are higher up.
 
 ### To stop things cleanly (also useful for end of night):
+
+If you turn rts2-mon off (hit F9, select States > OFF in top menu) at morning twilight, that will prevent it from taking morning flats.
 
 ```
 rts2-queue --queue plan --clear
