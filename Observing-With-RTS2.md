@@ -37,13 +37,13 @@ Four icons have been created to help with rts2 startup, and should be clicked on
    * Wait until the biases and flats are done.
    * Press the After Flat Settings button.  
 
-### To start calibrations:
+<!---  ### To start calibrations:
 * 30 minutes before flats will start (see below), you should have the dome and telescope open and ready, but rts2-mon should not have control of the telescope while you are in the dome.
 * Run rts2-mon to start an instance of rts2
 * Select SEL in the left window, then scroll through variables in the right window. Look for "flat_beginning." This will show the time that it will start taking evening flats and a countdown to the time. (Note that "flat_ending" is the time it will start morning flats, not the time that evening flats will end.)
 * It can take darks before the start of flats, and also after flats finish (?)
 * To activate rts2 control of the telescope: F9 to top menu, move over to States, select On, answer Yes to question. This will move the telescope!  So you do this AFTER you have opened dome and mirror covers, but BEFORE the flat_beginning time.
-* From the control room, watch the telescope on the video screen as it starts flats. You can then turn the video camera off.
+* From the control room, watch the telescope on the video screen as it starts flats. You can then turn the video camera off."
 
 ### RTS2 stuff -- Some useful commands to run and get a queue setup on the 'Shell on Bigpop' window you started above.
 
@@ -80,6 +80,9 @@ a couple of lines toward the bottom that wrap around and throw off the display
 of where your cursor is vs what variable you are editing.  This affected
 "plan_queing". If in doubt, the line of descriptive text and the variable 
 choices offered when you hit ENTER are correct when the cursor position is not.
+
+--->
+
 
 ### Focusing
 Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
