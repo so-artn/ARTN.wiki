@@ -15,7 +15,7 @@ Double click on these icons:
   * Click “Telescope” in Sky View window and select INDI panel and do the following:
      * Expand “TCS-NG-INDI”
      * Telemetry ⇒ Connection ⇒ On
-     * Actions ⇒ Enable: this enables the telescope, and allows the focus and dome modules to update, as well as allows you to use the paddle on the bottom of the scope.
+     * Telementry ⇒ Actions ⇒ Enable: this enables the telescope, and allows the focus and dome modules to update, as well as allows you to use the paddle on the bottom of the scope.
      * Expand “Dome-NG-INDI”
      * Dome Control ⇒ Connection ⇒ On
      * Expand “FOCUS-NG-INDI”
