@@ -35,7 +35,7 @@ Four icons have been created to help with rts2 startup, and should be clicked on
 * RTS2 Web App.  The username and password should be saved for you.
    * Click on the 'HARD OFF evening' button and hit 'on' on the pull down menu.  Then refresh the web site.
    * Wait until the biases and flats are done.
-   * Press Good Start button.  Note that this sets dome_auto to true, and the dome may start moving.
+   * Press the After Flat Settings button.  
 
 ### To start calibrations:
 * 30 minutes before flats will start (see below), you should have the dome and telescope open and ready, but rts2-mon should not have control of the telescope while you are in the dome.
