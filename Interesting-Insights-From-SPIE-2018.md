@@ -1,0 +1,19 @@
+# Insights and Interesting Talks From SPIE 2018
+
+## _ImageX 3.0_ for archiving data
+
+ImageX 3.0 is a web based image archiving system. You can archive data with a script or a user can do it with an HTML from. It has some quick look image utilities and other useful tools. Most importantly, it has a fairly powerful search tool. It can be downloaded in a docker container and run with a few lines in a bash shell on one of our local servers. He also has a demo page [here](https://imagex.sca.iu.edu) but I would start with a recent paper [here](https://iu.app.box.com/v/ADASS2017-ImageXDockerPaper).
+I emailed the lead developer and he seemed happy to answer questions and give advice.   
+
+
+## MMTO and Astroplan
+I was wowed by Duane's presentation on the MMT queueing with restful framework and web front end. It looked great and we should copy them! I also talked to Petr about using Astroplan and he seemed interested in integrating that with RTS2. 
+
+## General logging and display of data. 
+
+Lots of open source tools, engineering logs and such I shall list them in no particular order
+
+* [Reddis: an in memory storage database so its fast but volatile.](https://redis.io/)
+* 
+
+# Much More to come...
