@@ -9,14 +9,18 @@ I emailed the lead developer and he seemed happy to answer questions and give ad
 ## MMTO and Astroplan
 I was wowed by Duane's presentation on the MMT queueing with restful framework and web front end. It looked great and we should copy them! I also talked to Petr about using Astroplan and he seemed interested in integrating that with RTS2. 
 
-## General logging and display of data. 
+## Software products used by many different observatories. 
 
 Lots of open source tools, engineering logs and such I shall list them in no particular order
 
 * [Reddis: an in memory storage database so its fast but volatile.](https://redis.io/)
-* 
-
+* [Thirty Meter Telescope Common Software Software](https://github.com/tmtsoftware/csw-prod)
+* [Astroplan](http://astroplan.readthedocs.io/en/latest/)
+* [JIRA trouble ticket system (not free).](https://www.atlassian.com/software/jira)
+* [docker containerization software/low overhead linux virtualization.](https://www.docker.com/)
+* [Oauth 2.0 Web user 2 machine and machine 2 authentication](https://oauth.net/2/)
 ## First Contact Polymer optics protector and cleaner
 [It seemed magical!](https://www.photoniccleaning.com/FAQ-s/107.htm)
 
-# More to come...
+## The Abstract Observatory (LCO)
+This talk was given by Eric Saunders as a sort of thought experiment on networking very heterogeneous observatories. The basic ideas is you package the idiosyncrasies of different observatories and separate them from the generic qualities: sky conditions, user access etc. They are implementing this system at SOAR telescope in CHile. We should read this paper when it is published.  
