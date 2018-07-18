@@ -12,7 +12,7 @@ Double click on these icons:
 * Safe Telescope Buttons
 * INDI server
 * xephem -- has been mostly set up as we want it, but do the following:
-  * Click “Telescope” in Sky View window and select INDI panel and do the following:
+  * Click “Telescope” in Sky View (under the View tab along the top) window and select INDI panel and do the following:
      * Expand “TCS-NG-INDI”
      * Telemetry ⇒ Connection ⇒ On
      * Telementry ⇒ Actions ⇒ Enable: this enables the telescope, and allows the focus and dome modules to update, as well as allows you to use the paddle on the bottom of the scope.
