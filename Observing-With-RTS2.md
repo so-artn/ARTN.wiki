@@ -18,6 +18,7 @@ Double click on these icons:
      * Telementry ⇒ Actions ⇒ Enable: this enables the telescope, and allows the focus and dome modules to update, as well as allows you to use the paddle on the bottom of the scope.
      * Expand “Dome-NG-INDI”
      * Dome Control ⇒ Connection ⇒ On
+     * “Dome-NG-INDI” ⇒ Dome Actions ⇒ Initialize
      * “Dome-NG-INDI” ⇒ Dome Actions ⇒ Auto (the dome should move at this point)
      * Expand “FOCUS-NG-INDI”
      * Focus Control ⇒ Connection ⇒ On
