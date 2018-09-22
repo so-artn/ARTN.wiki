@@ -2,7 +2,7 @@ Updated as of May 4, 2018
 
 Please try to have the setup process done roughly 40 min before the start of twilight so that flat fields can potentially be taken.
 
-If it is the beginning of the night, follow the instructions here to open the telescope:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=61_tcs_ng_operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.
+If it is the beginning of the night, follow the instructions here to open the telescope:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=61_tcs_ng_operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.  Put in dome recentering text.
 
 
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
@@ -18,7 +18,7 @@ Double click on these icons:
      * Telementry ⇒ Actions ⇒ Enable: this enables the telescope, and allows the focus and dome modules to update, as well as allows you to use the paddle on the bottom of the scope.
      * Expand “Dome-NG-INDI”
      * Dome Control ⇒ Connection ⇒ On
-     * “Dome-NG-INDI” ⇒ Dome Actions ⇒ Initialize
+     * If you have recentered dome, then “Dome-NG-INDI” ⇒ Dome Actions ⇒ Initialize 
      * “Dome-NG-INDI” ⇒ Dome Actions ⇒ Auto (the dome should move at this point)
      * Expand “FOCUS-NG-INDI”
      * Focus Control ⇒ Connection ⇒ On
