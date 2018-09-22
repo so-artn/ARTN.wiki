@@ -34,7 +34,7 @@ Four icons have been created to help with rts2 startup, and should be clicked on
    * the filter wheel gets read here and so you should wait for it.
 * rts2-mon -- this will start an instance of rts2.  
 * RTS2 Web App.  The username and password should be saved for you.
-   * Click on the 'HARD OFF evening' button and hit 'on' on the pull down menu.  Then refresh the web site.
+   * Click on the 'HARD OFF evening' button and hit 'on' on the pull down menu.  
    * Wait until the biases and flats are done.
    * Press the After Flat Settings button.  
 
