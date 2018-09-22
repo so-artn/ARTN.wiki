@@ -85,9 +85,11 @@ choices offered when you hit ENTER are correct when the cursor position is not.
 
 
 ### Focusing
-Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
+A decent value to assert at the beginning of the night is 2400, and this is our recommendation until the focus script is fixed (there are currently AZCAM issues).  
+
+[//]: # "Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
 check focus in the conventional way (take several images stepping the focus control with the
-INDI panel and find the best one). Then restart RTS2 control of the telescope.
+INDI panel and find the best one). Then restart RTS2 control of the telescope."
 
 ### To start night-time observing:
 * If you don't already have rts2 running from evening calibrations: F9 to top menu, move over to States, select On, answer Yes to question. This will move the telescope!
