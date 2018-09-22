@@ -19,7 +19,7 @@ Double click on these icons:
      * Expand “Dome-NG-INDI”
      * Dome Control ⇒ Connection ⇒ On
      * If you have recentered dome, then “Dome-NG-INDI” ⇒ Dome Actions ⇒ Initialize 
-     * “Dome-NG-INDI” ⇒ Dome Actions ⇒ Auto (the dome should move at this point)
+     * “Dome-NG-INDI” ⇒ Dome Actions ⇒ Auto 
      * Expand “FOCUS-NG-INDI”
      * Focus Control ⇒ Connection ⇒ On
 
