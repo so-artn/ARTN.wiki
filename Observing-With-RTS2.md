@@ -83,6 +83,8 @@ choices offered when you hit ENTER are correct when the cursor position is not.
 
 --->
 
+![RTS2 Status Page](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/RTS2_webapp_home.png)
+
 
 ### Focusing
 A decent value to assert at the beginning of the night is 2400, and this is our recommendation until the focus script is fixed (there are currently AZCAM issues).  
@@ -90,6 +92,11 @@ A decent value to assert at the beginning of the night is 2400, and this is our 
 [//]: # "Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
 check focus in the conventional way (take several images stepping the focus control with the
 INDI panel and find the best one). Then restart RTS2 control of the telescope."
+
+
+# 
+### Disregard most comments below unless you are in a pinch.
+#
 
 ### To start night-time observing:
 * If you don't already have rts2 running from evening calibrations: F9 to top menu, move over to States, select On, answer Yes to question. This will move the telescope!
@@ -142,7 +149,7 @@ doing something like repeating objects that are higher up.
 If you want to interrupt an object and skip to the next object, e.g. there is a problem, or the
 object is getting to too large airmass, etc, you can use rts2-mon > F9 > States > Off to turn rts2 off,
 and then turn it back on again. It will go to the object at the top of the queue, which is the next 
-object. 
+object. "
 
 ### To stop things cleanly (also useful for end of night):
 
