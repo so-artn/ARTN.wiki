@@ -6,11 +6,13 @@ If it is the beginning of the night, follow the instructions here to open the te
 
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
 
-Simply click on the 'Start Everything' button, and then log into the RTSHOME page with the username/password provided.  Start the RTS2 system by clicking on the 'Hard Off' button and choosing start on the pull down.
-
 On AZCAM computer (bigccd), double click StartMont4K icon, and then select configuration number 2 -- this is the special RTS2 instance of Azcam and please only use this.  Check the Instrument tab, and make sure the 'Enable Instrument' button is clicked.  Also, under Telescope, 'Enable Telescope'. It is essential to do this before starting RTS2. Clicking the Enable Instrument and Telescope buttons tells AzCam to write important keywords (filter, telescope RA/Dec, etc) into the image header.
 
-Now move back to gerard and your rts2 login there.
+
+On gerard, simply click on the 'Start Everything' button, and then log into the RTSHOME page with the username/password provided.  Start the RTS2 system by clicking on the 'Hard Off' button and choosing 'on' on the pull down.  Wait until the biases and flats are done, and then press the After Flat Settings button.  
+
+
+<!--- Now move back to gerard and your rts2 login there.
 Four icons have been created to help with rts2 startup, and should be clicked on in this order:
 * RTS2 Dataserver -- This will directly start up the RTS2 dataserver.  If this works right, it should allow the data files to be written on gerard and pop up a ds9 that displays each image as it is taken.
 * Kill RTS2 -- Makes sure that there are no zombie RTS2's around.
@@ -22,51 +24,8 @@ Four icons have been created to help with rts2 startup, and should be clicked on
    * Click on the 'HARD OFF evening' button and hit 'on' on the pull down menu.  
    * Wait until the biases and flats are done.
    * Press the After Flat Settings button.  
-
-<!---  ### To start calibrations:
-* 30 minutes before flats will start (see below), you should have the dome and telescope open and ready, but rts2-mon should not have control of the telescope while you are in the dome.
-* Run rts2-mon to start an instance of rts2
-* Select SEL in the left window, then scroll through variables in the right window. Look for "flat_beginning." This will show the time that it will start taking evening flats and a countdown to the time. (Note that "flat_ending" is the time it will start morning flats, not the time that evening flats will end.)
-* It can take darks before the start of flats, and also after flats finish (?)
-* To activate rts2 control of the telescope: F9 to top menu, move over to States, select On, answer Yes to question. This will move the telescope!  So you do this AFTER you have opened dome and mirror covers, but BEFORE the flat_beginning time.
-* From the control room, watch the telescope on the video screen as it starts flats. You can then turn the video camera off."
-
-### RTS2 stuff -- Some useful commands to run and get a queue setup on the 'Shell on Bigpop' window you started above.
-
-```
-rts2-queue  ; to check what's in each queue; "plan" is the default queue
-rts2-queue --queue plan --clear   ; will clear it.
-
-; also useful:
-rts2-targetinfo <id> 
-rts2-targetlist 
-```
-
-to populate queue from the LOTIS list using Sam's script to parse LOTIS:
-```
-cd ~rts2obs/readlotis
-python read_superlotis.py
-```
-Answer y to the question about populating.
-type rts2-queue to check what is in the queue
-
-To generate a list of targets and RTS2 scripts for them from a simple text file, see the make_newobs.py script at [https://github.com/bjweiner/ARTN/blob/master/scripts/make_newobs.py](https://github.com/bjweiner/ARTN/blob/master/scripts/make_newobs.py)
-
-Some useful commands for
-`rts2-mon`
-* TAB to switch between panels
-* up and down arrows to move between lines
-* left and right arrows scroll the panel left/right
-* in the upper right panel, hit Enter to edit a line/variable
-* F9 to get access to the top line menu 
-* Esc to leave the top line menu
-
-Note: there was something funny about the display in the SEL tab. There are
-a couple of lines toward the bottom that wrap around and throw off the display 
-of where your cursor is vs what variable you are editing.  This affected
-"plan_queing". If in doubt, the line of descriptive text and the variable 
-choices offered when you hit ENTER are correct when the cursor position is not.
-
+--->
+<!---  
 --->
 
 ![RTS2 Status Page](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/RTS2_webapp_home.png)
