@@ -38,6 +38,12 @@ Four icons have been created to help with rts2 startup, and should be clicked on
 ### Focusing
 A decent value to assert at the beginning of the night is 2400, and this is our recommendation until the focus script is fixed (there are currently AZCAM issues).  
 
+### Putting Objects in the Queue
+An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'fillable.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
+
+![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Screen%20Shot%202018-09-22%20at%208.22.23%20PM.png)
+
+
 [//]: # "Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
 check focus in the conventional way (take several images stepping the focus control with the
 INDI panel and find the best one). Then restart RTS2 control of the telescope."
