@@ -43,6 +43,10 @@ An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Screen%20Shot%202018-09-22%20at%208.22.23%20PM.png)
 
+This will then display all of the objects in the SuperLotis queue.  Again change to the 'lotisweb.queue' pull down choice, and then hit the 'Populate RTS2 Queue' button.  This should then put these objects into the queue, and start observing!  From there, it is always worth going back to the RTS2 Home page and seeing that the queue is filled up, and science images are being taken.
+
+![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Screen%20Shot%202018-09-22%20at%208.31.50%20PM.png)
+
 
 [//]: # "Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
 check focus in the conventional way (take several images stepping the focus control with the
