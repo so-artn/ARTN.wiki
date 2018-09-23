@@ -9,7 +9,11 @@ On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user r
 On AZCAM computer (bigccd), double click StartMont4K icon, and then select configuration number 2 -- this is the special RTS2 instance of Azcam and please only use this.  Check the Instrument tab, and make sure the 'Enable Instrument' button is clicked.  Also, under Telescope, 'Enable Telescope'. It is essential to do this before starting RTS2. Clicking the Enable Instrument and Telescope buttons tells AzCam to write important keywords (filter, telescope RA/Dec, etc) into the image header.
 
 
-On gerard, simply click on the 'Start Everything' button, and then log into the RTSHOME page with the username/password provided.  Start the RTS2 system by clicking on the 'Hard Off' button and choosing 'on' on the pull down.  Wait until the biases and flats are done, and then press the After Flat Settings button.  
+On gerard, simply click on the 'Start Everything' button, and then log into the RTSHOME page with the username/password provided.  
+
+![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/start_everything.png)
+
+Start the RTS2 system by clicking on the 'Hard Off' button and choosing 'on' on the pull down.  Wait until the biases and flats are done, and then press the After Flat Settings button.  
 
 
 <!--- Now move back to gerard and your rts2 login there.
