@@ -6,21 +6,8 @@ If it is the beginning of the night, follow the instructions here to open the te
 
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
 
-Double click on these icons:
-* galilserver
-* Safe Telescope Buttons
-* INDI server
-* xephem -- has been mostly set up as we want it, but do the following:
-  * Click “Telescope” in Sky View (under the View tab along the top) window and select INDI panel and do the following:
-     * Expand “TCS-NG-INDI”
-     * Telemetry ⇒ Connection ⇒ On
-     * Telementry ⇒ Actions ⇒ Enable: this enables the telescope, and allows the focus and dome modules to update, as well as allows you to use the paddle on the bottom of the scope.
-     * Expand “Dome-NG-INDI”
-     * Dome Control ⇒ Connection ⇒ On
-     * If you have recentered dome, then “Dome-NG-INDI” ⇒ Dome Actions ⇒ Initialize 
-     * “Dome-NG-INDI” ⇒ Dome Actions ⇒ Auto 
-     * Expand “FOCUS-NG-INDI”
-     * Focus Control ⇒ Connection ⇒ On
+Simply click on the 'Start Everything' button, and then log into the RTSHOME page with the username/password provided.  
+
 
 On AZCAM computer (bigccd), double click StartMont4K icon, and then select configuration number 2 -- this is the special RTS2 instance of Azcam and please only use this.  Check the Instrument tab, and make sure the 'Enable Instrument' button is clicked.  Also, under Telescope, 'Enable Telescope'. It is essential to do this before starting RTS2. Clicking the Enable Instrument and Telescope buttons tells AzCam to write important keywords (filter, telescope RA/Dec, etc) into the image header.
 
