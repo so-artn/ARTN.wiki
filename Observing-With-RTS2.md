@@ -52,6 +52,8 @@ This will then display all of the objects in the SuperLotis queue.  Again change
 check focus in the conventional way (take several images stepping the focus control with the
 INDI panel and find the best one). Then restart RTS2 control of the telescope."
 
+You can also put targets into the queue 'by hand', but it is a little clunky.  First, click on the Queue Manager tab, and click the 'Edit' button.  A new screen will come up, and you can click on the 'Add New' button.  Fill in the form with the target name and coordinates, and the observations you want.  You can specify multiple filters if you keep clicking update.  You will have to re-fill in the 'Amount' field, but everything still works, just keep going.  Once you are done, click 'Update' a final time.  Click on the Queue Manager in the top right of the page again, and then hit the 'Display' button.  Again, the 'Amount' will be blank.  If this looks alright, just hit the 'Populate RTS2 Queue' button.  Give it a moment, and then you can return to the RTS2 Home page, and watch the magic happen!
+
 
 # 
 ### Disregard most comments below unless you are in a pinch.
