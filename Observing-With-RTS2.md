@@ -6,8 +6,7 @@ If it is the beginning of the night, follow the instructions here to open the te
 
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
 
-Simply click on the 'Start Everything' button, and then log into the RTSHOME page with the username/password provided.  
-
+Simply click on the 'Start Everything' button, and then log into the RTSHOME page with the username/password provided.  Start the RTS2 system by clicking on the 'Hard Off' button and choosing start on the pull down.
 
 On AZCAM computer (bigccd), double click StartMont4K icon, and then select configuration number 2 -- this is the special RTS2 instance of Azcam and please only use this.  Check the Instrument tab, and make sure the 'Enable Instrument' button is clicked.  Also, under Telescope, 'Enable Telescope'. It is essential to do this before starting RTS2. Clicking the Enable Instrument and Telescope buttons tells AzCam to write important keywords (filter, telescope RA/Dec, etc) into the image header.
 
