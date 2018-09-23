@@ -1,4 +1,4 @@
-Updated as of May 4, 2018
+Updated as of Sep 22, 2018
 
 Please try to have the setup process done roughly 40 min before the start of twilight so that flat fields can potentially be taken.
 
