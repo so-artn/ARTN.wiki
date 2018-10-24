@@ -9,7 +9,9 @@ On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user r
 On AZCAM computer (bigccd), double click StartMont4K icon, and then select configuration number 2 -- this is the special RTS2 instance of Azcam and please only use this.  Check the Instrument tab, and make sure the 'Enable Instrument' button is clicked.  Also, under Telescope, 'Enable Telescope'. It is essential to do this before starting RTS2. Clicking the Enable Instrument and Telescope buttons tells AzCam to write important keywords (filter, telescope RA/Dec, etc) into the image header.
 
 
-On gerard, simply click on the 'Start Everything' button, and then log into the RTSHOME page with the username/password provided. The RTS2 home page may at first say it cannot connect. Wait a few seconds and hit refresh
+On gerard, simply click on the 'Start Everything' button. A bunch of windows will pop up including the RTS2 home page. Log into the RTS2 HOME page with the username/password provided. The RTS2 home page may at first say it cannot connect. Wait a few seconds and hit refresh
+
+Another window that pops up is a window with Big buttons that say cancel and Start/Stop. You can use the Start/Stop button to enable the telescope and also turn Auto Dome ON and initialize the dome. (Make sure you center the dome first.)
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/start_everything.png)
 
