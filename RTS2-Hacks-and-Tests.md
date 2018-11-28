@@ -15,3 +15,12 @@ _sudo rts2-queue --queue plan 2_
 **If you want to see a list of all pen a terminal to bigpop and type:**
 
 rts2-targetlist | less
+
+
+# The rest of these are for advanced users
+
+**Changing the flat scripts**
+
+Open a terminal on bigpop and type:
+
+nano /etc/rts2/flat.py
