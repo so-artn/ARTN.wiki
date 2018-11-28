@@ -40,6 +40,8 @@ Four icons have been created to help with rts2 startup, and should be clicked on
 ### Focusing
 A decent value to assert at the beginning of the night is 2400, and this is our recommendation until the focus script is fixed (there are currently AZCAM issues).  You can adjust the focus using the F0 tab in rts2-mon.
 
+To do a pointing / focus test manually, exit Azcam on the Azcam computer, then restart Azcam and put it in normal mode by typing 1 at the prompt. Then try running the focus sequence script in C:\data\mont4k\focus.run. Try a focus step of 50, 75 pixel shift between exposures. Set the Mont4k exposure window to image type 'object', exp time 15 sec (for example on a blank field), and unclick 'test' status.
+
 ### Putting Objects in the Queue
 An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
 
