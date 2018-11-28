@@ -38,9 +38,15 @@ Four icons have been created to help with rts2 startup, and should be clicked on
 
 
 ### Focusing
-A decent value to assert at the beginning of the night is 2400, and this is our recommendation until the focus script is fixed (there are currently AZCAM issues).  You can adjust the focus using the F0 tab in rts2-mon.
+A decent value to assert at the beginning of the night is 2400, and this is our recommendation until the focus script is fixed (there are currently AZCAM issues).  You can adjust the focus using the F0 tab in rts2-mon. Hit tab to switch to the pane with the variables, use the arrow key to get to FOC_TAR (which should have a W to the left to indicate writable), hit return, and enter the desired value (a little text entry box may appear to type this in).
 
-To do a pointing / focus test manually, exit Azcam on the Azcam computer, then restart Azcam and put it in normal mode by typing 1 at the prompt. (May need to hit 'reset' in Azcam?) Then try running the focus sequence script on the AZcam computer in C:\data\mont4k\focus.run. Try e.g. 7 exposures, focus step of 50, 75 pixel shift between exposures. Set the Mont4k exposure window to image type 'object', exp time 15 sec (for example on a blank field). Before you start the script, set the initial value using the F0 tab in rts2-mon, or set it within xephem. For example, if you set the initial value to 2250 and do a loop of 7 exposures with step=50, the loop will be centered at 2400. You can analyze the image on gerard using IRAF/imexam. The pixel shift between the last 2 steps is larger to let you identify the direction of the sequence (the script output mentions this).
+[//]: # "Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
+check focus in the conventional way (take several images stepping the focus control with the
+INDI panel and find the best one). Then restart RTS2 control of the telescope."
+
+To do a pointing / focus test outside RTS2, but using a script to step the values and do incremental readout of the image, exit Azcam on the Azcam computer, then restart Azcam and put it in normal mode by typing 1 at the prompt. (May need to hit 'reset' in Azcam?) Then try running the focus sequence script on the AZcam computer in C:\data\mont4k\focus.run. Try e.g. 7 exposures, focus step of 50, 75 pixel shift between exposures. Set the Mont4k exposure window to image type 'object', exp time 15 sec (for example on a blank field). Before you start the script, set the initial value using the F0 tab in rts2-mon, or set it within xephem. For example, if you set the initial value to 2250 and do a loop of 7 exposures with step=50, the loop will be centered at 2400. You can analyze the image on gerard using IRAF/imexam. The pixel shift between the last 2 steps is larger to let you identify the direction of the sequence (the script output mentions this).
+
+After you've done this manual focus run, you'll have to: exit Azcam and restart it in mode '2' for RTS2; then restart RTS2 to communicate with the camera: hit the 'kill RTS2' button on gerard, then open a terminal on bigpop and type 'sudo service rts2 start'. This will eventually open a new rts2-mon window. You should then set the focus to your desired value in the F0 tab as described above.
 
 ### Putting Objects in the Queue
 An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
@@ -50,11 +56,6 @@ An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue
 This will then display all of the objects in the SuperLotis queue.  Again change to the 'lotisweb.queue' pull down choice, and then hit the 'Populate RTS2 Queue' button.  This should then put these objects into the queue, and start observing!  From there, it is always worth going back to the RTS2 Home page and seeing that the queue is filled up, and science images are being taken.
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Screen%20Shot%202018-09-22%20at%208.31.50%20PM.png)
-
-
-[//]: # "Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
-check focus in the conventional way (take several images stepping the focus control with the
-INDI panel and find the best one). Then restart RTS2 control of the telescope."
 
 You can also put targets into the queue 'by hand', but it is a little clunky.  First, click on the Queue Manager tab, and click the 'Edit' button.  A new screen will come up, and you can click on the 'Add New' button.  Fill in the form with the target name and coordinates, and the observations you want.  You can specify multiple filters if you keep clicking update.  You will have to re-fill in the 'Amount' field, but everything still works, just keep going.  Once you are done, click 'Update' a final time.  Click on the Queue Manager in the top right of the page again, and then hit the 'Display' button.  Again, the 'Amount' will be blank.  If this looks alright, just hit the 'Populate RTS2 Queue' button.  Give it a moment, and then you can return to the RTS2 Home page, and watch the magic happen!
 
