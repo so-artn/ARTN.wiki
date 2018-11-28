@@ -24,3 +24,5 @@ rts2-targetlist | less
 Open a terminal on bigpop and type:
 
 nano /etc/rts2/flat.py
+
+That script is called by rts2 but most of the work is done by the flats.py script in _/home/rts2obs/software/rts2/python/rts2_ . This script hast to be installed by typing sudo make install in that directory. 
