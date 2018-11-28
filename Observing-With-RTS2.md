@@ -38,7 +38,7 @@ Four icons have been created to help with rts2 startup, and should be clicked on
 
 
 ### Focusing
-A decent value to assert at the beginning of the night is 2400, and this is our recommendation until the focus script is fixed (there are currently AZCAM issues).  
+A decent value to assert at the beginning of the night is 2400, and this is our recommendation until the focus script is fixed (there are currently AZCAM issues).  You can adjust the focus using the F0 tab in rts2-mon.
 
 ### Putting Objects in the Queue
 An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
