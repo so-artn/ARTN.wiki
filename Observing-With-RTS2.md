@@ -1,4 +1,4 @@
-Updated as of Sep 22, 2018
+Updated as of Nov 22, 2018
 
 Please try to have the setup process done roughly 40 min before the start of twilight so that flat fields can potentially be taken.  RTS2 will try to start twilight flats when the sun is a few degrees below the horizon, so a few minutes after sunset.
 
