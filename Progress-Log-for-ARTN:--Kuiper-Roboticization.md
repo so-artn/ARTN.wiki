@@ -13,7 +13,7 @@ Jan 10, 2019 --
 
 First thing to check:  Does the flat script run even if the 'After Flats' button is pressed? -- This question was not answered due to the following problem.
 
-Early in the evening we are running into some issues with the ARTN web page -- we are thinking that it has to do with hitting the database too much.
+Early in the evening we are running into some issues with the ARTN web page -- we are thinking that it has to do with hitting the database too much.  After some discussion, we have decided that bigpop is not up to the job.  We are going to spec out an appropriate ARTN computer for the mountain.
 
 Scott streamlined the start/ending of the night.  The buttons and procedure and have been updated in the wiki.
 
