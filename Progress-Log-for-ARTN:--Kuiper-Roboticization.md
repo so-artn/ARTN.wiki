@@ -8,3 +8,7 @@ DS: Caught up on ARTN with Scott and Sam.
     Started log page (this page!).
 
 Scott and Sam: Began work on message page to let us know the status of RTS2.  This will appear in the RTS2 queue manager.
+
+Jan 10, 2019 -- 
+
+First thing to check:  Does the flat script run even if the 'After Flats' button is pressed?
