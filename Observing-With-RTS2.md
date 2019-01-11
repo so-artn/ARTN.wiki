@@ -2,7 +2,7 @@ Updated as of Nov 22, 2018
 
 Please try to have the setup process done roughly 40 min before the start of twilight so that flat fields can potentially be taken.  RTS2 will try to start twilight flats when the sun is a few degrees below the horizon, so a few minutes after sunset.
 
-If it is the beginning of the night, follow the instructions here to open the telescope:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=61_tcs_ng_operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.  If you must recenter the dome using the box on the south wall, now is a good time to do that.
+If it is the beginning of the night, follow the instructions here to open the telescope:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=61_tcs_ng_operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.  If you must recenter the dome using the box on the south wall, now is a good time to do that (you will still need to initialize the dome after you do this on the Start/Cancel button that comes up after starting up RTS2).
 
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
 
@@ -11,7 +11,7 @@ On AZCAM computer (bigccd), double click StartMont4K icon, and then select confi
 
 On gerard, simply click on the 'Start Everything' button. A bunch of windows will pop up including the RTS2 home page in the web browser. Log into the RTS2 HOME page with the username/password provided. The RTS2 home page may at first say it cannot connect. Wait a few seconds and hit refresh on the web browser.
 
-Another window that pops up is a window with Big buttons that say cancel and Start/Stop. You will use the Start/Stop button to enable the telescope and also turn Auto Dome ON and initialize the dome. (Make sure you center the dome first.) Click the Start button so that RTS2 can talk to the telescope. This will also set Auto Dome on (both needed for twilight flats).
+Another window that pops up is a window with Big buttons that say Cancel and Start/End of Night. You will use the Start/End of Night button to enable the telescope and also turn Auto Dome ON and initialize the dome. The Start of Night takes care of all these telescope and dome initialization tasks.  (Make sure you center the dome first.) Conversely, the End of Night button will turn Auto Dome off, stow the telescope and will disable the telescope (completing all these tasks will take a while).  Click the Start button so that RTS2 can talk to the telescope. This will also set Auto Dome on (both needed for twilight flats).
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/start_everything.png)
 
