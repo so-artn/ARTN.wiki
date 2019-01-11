@@ -21,4 +21,4 @@ Scott streamlined the start/ending of the night.  The buttons and procedure have
 
 Sand edited the wiki a little -- it turns out we were missing a step where we had to load the rts2 header into AZcam.  (We were using the previous observer's fits template.).  Sand also wrote an 'End of Night' procedure.
 
-Scott found some tell-tale signs of when the camera driver will fallout. He elaborated on the Driver Fallout issue
+Scott found some tell-tale signs of when the camera driver will fallout. He elaborated on the [Drivers Falling Out Issues](https://github.com/bjweiner/ARTN/issues/3)
