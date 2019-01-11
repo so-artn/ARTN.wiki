@@ -11,8 +11,10 @@ Scott and Sam: Began work on message page to let us know the status of RTS2.  Th
 
 Jan 10, 2019 -- 
 
-First thing to check:  Does the flat script run even if the 'After Flats' button is pressed?
+First thing to check:  Does the flat script run even if the 'After Flats' button is pressed? -- This question was not answered due to the following problem.
 
 Early in the evening we are running into some issues with the ARTN web page -- we are thinking that it has to do with hitting the database too much.
+
+Scott streamlined the start/ending of the night.  The buttons and procedure and have been updated in the wiki.
 
 Sand edited the wiki a little -- it turns out we were missing a step where we had to load the rts2 header into AZcam.  We were using the previous observer's fits template.
