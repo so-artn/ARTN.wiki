@@ -66,7 +66,7 @@ You can also put targets into the queue 'by hand', but it is a little clunky.  F
 Note that if you restart RTS2 to get out of a bad state, you will likely have to reset some variables. If you do a Hard Off and then On from the webpage, you may need to click the After Flats Settings button on the webpage against. If you stop and restart the RTS2 service, you will have to click After Flats, and you also need to reset the focus (F0 > FOC_TAR) to your preferred value.
 
 ## End of night shut down.
-Once you are done observing, go to the big Start/Stop button.  Click on 'Autodome off and Stow'.  You cannot hit the 'STOP' button first
+Once you are done observing, go to the big Start/Stop button.  Click on 'End of Night', and wait until the telescope has stowed, etc.  Then go to the RTS2 web page and switch from the 'On' to 'Off' state.  Then you should be done.  Go upstairs and close the dome, mirror cover, etc like a normal night. Fill the dewar, etc. If it is the last night of ARTN observing, log out of the gerard computer.
 
 # 
 ### Disregard most comments below unless you are in a pinch.
