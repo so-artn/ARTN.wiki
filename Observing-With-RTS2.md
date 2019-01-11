@@ -15,6 +15,7 @@ On gerard, simply click on the 'Start Everything' button. A bunch of windows wil
 
 Another window that pops up is a window with Big buttons that say Cancel and Start/End Night. You will use the Start/End of Night button to enable the telescope and also turn Auto Dome ON and initialize the dome. First, hit the 'Init Dome' button (this initializes the dome position that you tweaked upstairs).  Then hit Start of Night, which takes care of all other telescope and autodome tasks.   Conversely, the End of Night button will turn Auto Dome off, stow the telescope and will disable the telescope (completing all these tasks will take a while).  
 
+![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Start_Stop_button.png)
 
 Start the RTS2 system by clicking on the 'Hard Off' button and choosing 'on' on the pull down.  Wait until the biases and flats are done, and then press the After Flat Settings button.  
 
