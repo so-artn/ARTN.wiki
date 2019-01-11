@@ -63,6 +63,10 @@ You can also put targets into the queue 'by hand', but it is a little clunky.  F
 
 Note that if you restart RTS2 to get out of a bad state, you will likely have to reset some variables. If you do a Hard Off and then On from the webpage, you may need to click the After Flats Settings button on the webpage against. If you stop and restart the RTS2 service, you will have to click After Flats, and you also need to reset the focus (F0 > FOC_TAR) to your preferred value.
 
+## End of night shut down.
+
+Yo yo yo, merry observing
+
 # 
 ### Disregard most comments below unless you are in a pinch.
 #
