@@ -11,9 +11,10 @@ On AZCAM computer (bigccd), double click StartMont4K icon, and then select confi
 
 On gerard, simply click on the 'Start Everything' button. A bunch of windows will pop up including the RTS2 home page in the web browser. Log into the RTS2 HOME page with the username/password provided. The RTS2 home page may at first say it cannot connect. Wait a few seconds and hit refresh on the web browser.
 
+![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/start_everything.png)
+
 Another window that pops up is a window with Big buttons that say Cancel and Start/End of Night. You will use the Start/End of Night button to enable the telescope and also turn Auto Dome ON and initialize the dome. The Start of Night takes care of all these telescope and dome initialization tasks.  (Make sure you center the dome first.) Conversely, the End of Night button will turn Auto Dome off, stow the telescope and will disable the telescope (completing all these tasks will take a while).  Click the Start button so that RTS2 can talk to the telescope. This will also set Auto Dome on (both needed for twilight flats).
 
-![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/start_everything.png)
 
 Start the RTS2 system by clicking on the 'Hard Off' button and choosing 'on' on the pull down.  Wait until the biases and flats are done, and then press the After Flat Settings button.  
 
