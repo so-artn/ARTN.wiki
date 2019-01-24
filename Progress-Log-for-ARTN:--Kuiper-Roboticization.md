@@ -29,4 +29,6 @@ Jan 24, 2019
 
 2. We observed some SN2018ivc.  That went smoothly, and so we decided to break something.
 
-3. We compile Petr's new code that was meant to fix the recurring camera driver dropout issue.  So far, things are not working cleanly -- all output images have pixel values of 512.  Will call Petr shortly.
+3. We compile Petr's new code that was meant to fix the recurring camera driver dropout issue.  So far, things are not working cleanly -- all output images have pixel values of 512.  Will call Petr shortly.  UPDATE: we were not able to get a hold of him.  Will try to have lunch with him tomorrow.
+
+4. We set up the rsync cron job to send all ARTN data down to scopenet under /data1/artn/rts2images/.  That was easy, but also a big victory.
