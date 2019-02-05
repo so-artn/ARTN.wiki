@@ -39,3 +39,5 @@ Scott & Sand went up the mountain during the day.
 
 Sand worked on the [ARTN Equipment Needs and Budget](https://docs.google.com/document/d/1EiPC2umqAGk-HLuPIriFWi0H_9s3Vha2DZLjXctt2tY/edit?usp=sharing) document.  Focus was on humidity and wind sensor.
 
+Scott has reworked things so that we no longer have to fiddle with the 'After Flats' button.  That will need to be tested on sky during the next run.
+
