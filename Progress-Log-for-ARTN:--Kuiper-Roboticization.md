@@ -32,3 +32,10 @@ Jan 24, 2019
 3. We compile Petr's new code that was meant to fix the recurring camera driver dropout issue.  So far, things are not working cleanly -- all output images have pixel values of 512.  Will call Petr shortly.  UPDATE: we were not able to get a hold of him.  Will try to have lunch with him tomorrow.
 
 4. We set up the rsync cron job to send all ARTN data down to scopenet under /data1/artn/rts2images/.  That was easy, but also a big victory.
+
+Feb 5, 2019
+
+Scott & Sand went up the mountain during the day.
+
+Sand worked on the [ARTN Equipment Needs and Budget](https://docs.google.com/document/d/1EiPC2umqAGk-HLuPIriFWi0H_9s3Vha2DZLjXctt2tY/edit?usp=sharing) document.  Focus was on humidity and wind sensor.
+
