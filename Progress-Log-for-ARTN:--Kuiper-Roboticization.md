@@ -44,3 +44,5 @@ Scott has reworked things so that we no longer have to fiddle with the 'After Fl
 Feb 19, 2019
 
 Scott is working on infrastructure to link up with Phil's ARTN Observation Request Portal.
+
+Dave messed around with astroplan and did some primitive scheduling of a telescope.
