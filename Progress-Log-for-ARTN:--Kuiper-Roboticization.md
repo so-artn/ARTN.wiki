@@ -41,3 +41,6 @@ Sand worked on the [ARTN Equipment Needs and Budget](https://docs.google.com/doc
 
 Scott has reworked things so that we no longer have to fiddle with the 'After Flats' button.  That will need to be tested on sky during the next run.
 
+Feb 19, 2019
+
+Scott is working on infrastructure to link up with Phil's ARTN Observation Request Portal.
