@@ -17,7 +17,7 @@ Another window that pops up is a window with Big buttons that say Cancel and Sta
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Start_Stop_button.png)
 
-Start the RTS2 system by clicking on the 'Hard Off' button and choosing 'on' on the pull down.  Wait until the biases and flats are done, and then press the After Flat Settings button.  
+Start the RTS2 system by clicking on the 'Hard Off' button and choosing 'on' on the pull down.  ~~Wait until the biases and flats are done, and then press the After Flat Settings button~~ After Flats button is no longer necessary.  
 
 
 <!--- Now move back to gerard and your rts2 login there.
