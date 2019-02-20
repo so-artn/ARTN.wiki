@@ -46,3 +46,20 @@ Feb 19, 2019
 Scott is working on infrastructure to link up with Phil's ARTN Observation Request Portal.
 
 Dave messed around with astroplan and did some primitive scheduling of a telescope.
+
+Night of Feb 19, 2019
+
+Below is an email from Peter Milne:
+
+1) weather was a major issue....clouds early and blowing snow late. We were open for maybe 2 hours. 
+2) We DID get focus images for Tim. In particular, we obtained a series of image pairs. Two each of 
+-400, -500, -600, +400, +500, +600.....relative to our best estimates of the focus. The seeing was 2 arcsec and 
+worse....so bear that in mind. 
+3) The queue manager failed and we were not able to upload targets. Scott worked on this for a good long time, 
+and then decided that since the changes were in support of Phil's software and we might never use the existing 
+queue manager interface ever again....perhaps there was little point in continuing to try to fix that. 
+4) Tim & Rachael were certified, after doing a complete lightning shutdown and cold startup after we closed. 
+
+All in all, some stuff was accomplished during a questionable night. Please be vigilant and aware that if it gets 
+windy (15+ mph), blowing snow might be an issue....and we have to close when it is "snowing in the dome" due to 
+wind-driven snow. Perhaps the snow on the surrounding trees has melted today. 
