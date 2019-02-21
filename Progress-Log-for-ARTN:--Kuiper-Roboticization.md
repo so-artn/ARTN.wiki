@@ -63,3 +63,27 @@ queue manager interface ever again....perhaps there was little point in continui
 All in all, some stuff was accomplished during a questionable night. Please be vigilant and aware that if it gets 
 windy (15+ mph), blowing snow might be an issue....and we have to close when it is "snowing in the dome" due to 
 wind-driven snow. Perhaps the snow on the surrounding trees has melted today. 
+
+Night of Feb 20, 2019 (from Phil Daly):
+
+Night of Feb 20, 2019
+
+
+Comments by PND: bigpop does not support the new ARTN ORP as seemlessly as we
+would like. My code uses Python 3.7 (because of f-strings) and bigpop only
+has 3.5. Installed conda and setup a venv with 3.7 but - for reasons that remain
+obscure - bigpop thinks the port is in use when it's not (I tried 5000 and
+7500). One thing we might all think about it where to host the portal as
+it's astronomer-facing and designed to support multiple telescopes. Nominally
+we can run one downtown and one at each telescope as, ultimately, they talk
+to a database. Comments welcome.
+
+
+So, I ran the code on my laptop which was fine. There was some shenanigans
+with credentials to access RTS2 which was resolved. The /orp/observe page was 
+updated to include links to RTS2 via Scott's example script. The page return 
+indicates a problem on the RTS2 side (it returns a NoneType object which 
+shouldn't happen). Scott will fix this and we will try the /orp/observe route 
+sometime next week - day-time testing is fine. All other ARTN ORP routes
+worked fine.  All in all, good solid progress towards implementing new 
+functionality for ARTN.
