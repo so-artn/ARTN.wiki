@@ -87,3 +87,7 @@ shouldn't happen). Scott will fix this and we will try the /orp/observe route
 sometime next week - day-time testing is fine. All other ARTN ORP routes
 worked fine.  All in all, good solid progress towards implementing new 
 functionality for ARTN.
+
+Day of March 7, 2019
+
+Scott & Phil are doing further integration work of AORP and ARTN-61 on the mountain.
