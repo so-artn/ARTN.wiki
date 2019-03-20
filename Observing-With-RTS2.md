@@ -65,6 +65,10 @@ You can also put targets into the queue 'by hand', but it is a little clunky.  F
 
 Note that if you restart RTS2 to get out of a bad state, you will likely have to reset some variables. If you do a Hard Off and then On from the webpage, you may need to click the After Flats Settings button on the webpage against. If you stop and restart the RTS2 service, you will have to click After Flats, and you also need to reset the focus (F0 > FOC_TAR) to your preferred value.
 
+## Troubleshooting
+
+If your images are coming back with just '512' pixel values: First hit the On button in the RTS2 Home page and go to off.  Wait for the exposure to finish.  And then go over to the AzCam window and hit the Reset button along the left column.  Go back to RTS2 and hit On again and you should be good to go.
+
 ## End of night shut down.
 Once you are done observing, go to the big Start/Stop button.  Click on 'End of Night', and wait until the telescope has stowed, etc.  Then go to the RTS2 web page and switch from the 'On' to 'Off' state.  Then you should be done.  Go upstairs and close the dome, mirror cover, etc like a normal night. Fill the dewar, etc. If it is the last night of ARTN observing, log out of the gerard computer.
 
