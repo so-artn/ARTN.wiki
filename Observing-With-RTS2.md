@@ -50,6 +50,35 @@ Unfortunately, you must do a focus run outside of RTS2(Scott is working on this)
 
 After you've done this manual focus run, you will have to restart the camera driver. To do this look at the top right hand side of the RTS2 home page. Here you will see all the camera drivers listed with red circular arrows next to them. **Double** click on the red arrow next to "C0" (the camera driver). ~~you'll have to: exit Azcam and restart it in mode '2' for RTS2; then restart RTS2 to communicate with the camera: hit the 'kill RTS2' button on gerard, then open a terminal on bigpop and type 'sudo service rts2 start'. This will eventually open a new rts2-mon window.~~  You should then set the focus to your desired value in the RTS2 home page as described above.
 
+Another option for determining best focus is to use a script developed by T. E. Pickering. It uses one or more images that are far enough out of focus for stars to clearly be donut-shaped. In practice +/- 400-600 focus counts is a good compromise between signal-to-noise, crowding, and mitigating effects of seeing. It is run on ``gerard`` as ``/home/rts2obs/conda/bin/mont4k_focus.py`` and its usage is:
+```
+rts2obs@gerard:~$ /home/rts2obs/conda/bin/mont4k_focus.py --help
+usage: mont4k_focus.py [-h] [--intra INTRA [INTRA ...]]
+                       [--extra EXTRA [EXTRA ...]]
+
+Script to analyze Kuiper-Mont4K images of out-of-focus stars and calculate
+focus corrections.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --intra INTRA [INTRA ...], -i INTRA [INTRA ...]
+                        Intra-focal FITS images to analyze
+  --extra EXTRA [EXTRA ...], -e EXTRA [EXTRA ...]
+                        Extra-focal FITS images to analyze
+```
+While this script does work with a single image, more accurate results are obtained with at least one each of intra and extra focal images. Here is an example of it running with two images:
+```
+rts2obs@gerard:~$ /home/rts2obs/conda/bin/mont4k_focus.py -i rts2focus0017.fits -e rts2focus0013.fits 
+INFO - Averaging focus for 1 intra-focus file:
+DEBUG - Got FOCUS=1992 from header for rts2focus0017.fits
+INFO - rts2focus0017.fits -- best_focus=2656.8359589536058
+INFO - Averaging focus for 1 extra-focus file:
+DEBUG - Got FOCUS=3190 from header for rts2focus0013.fits
+INFO - rts2focus0013.fits -- best_focus=2608.268535915595
+INFO - Median best-focus position = 2632.5522474346003
+```
+Just using one side of focus or the other tends to overshoot the best-focus, but using images from each side averages that out to produce a more accurate result. Work is ongoing to improve this calibration. This best-focus value can then be set in the RTS2 home page as described above.
+
 ### Putting Objects in the Queue
 An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
 
