@@ -91,3 +91,18 @@ functionality for ARTN.
 Day of March 7, 2019
 
 Scott & Phil are doing further integration work of AORP and ARTN-61 on the mountain.
+
+
+
+March 30th, 2019
+
+Continued work by Scott trying to figure out why the camera driver fails. Tonight the camera driver never really failed, but the executor failed often. I ran both the camera driver and executor in their own terminal. The executor would crash with a memory allocation when it was switching between targets. I installed valgind (a c/c++ debugger) to track down the malloc error, but the executor worked flawlessly after that. Very difficult bug to track down. 
+
+As I see it we have three main issues with RTS2 and nightly operation.
+
+1. AzCam gives an initialization error whenever RTS2 is restarted
+2. Camera driver crashes.
+3. Executor crashes. 
+
+I think 2 and 3 are related or maybe they are the same thing. I have another engineering night next weekend (April 7th.) I will continue this work then 
+
