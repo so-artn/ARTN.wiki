@@ -46,11 +46,20 @@ A decent value to assert at the beginning of the night is 2400, and this is our 
 check focus in the conventional way (take several images stepping the focus control with the
 INDI panel and find the best one). Then restart RTS2 control of the telescope."
 
-~~Unfortunately, you must do a focus run outside of RTS2(Scott is working on this). To do this move the telescope to a handy focus field (you may need xephem for this) and restart AzCam in normal mode by typing 1 at the prompt. Change the rootname field in AzCam preferences to "/home/rts2obs/data" then, double click on the AzCam console on the desktop.  In the very blue AzCam console type focus.run. It should then ask you for the focus run parameter e.g. 7 exposures, focus step of 50, 75 pixel shift between exposures. Set the Mont4k exposure window to image type 'object', exp time 15 sec (for example on a blank field). Before you start the script, set the initial value using the Focus Pos on the RTS2 home page, or set it within xephem. For example, if you set the initial value to 2250 and do a loop of 7 exposures with step=50, the loop will be centered at 2400.  You can analyze the image on gerard using IRAF/imexam. The pixel shift between the last 2 steps is larger to let you identify the direction of the sequence (the script output mentions this).
 
-After you've done this manual focus run, you will have to restart the camera driver. To do this look at the top right hand side of the RTS2 home page. Here you will see all the camera drivers listed with red circular arrows next to them. **Double** click on the red arrow next to "C0" (the camera driver). ~~you'll have to: exit Azcam and restart it in mode '2' for RTS2; then restart RTS2 to communicate with the camera: hit the 'kill RTS2' button on gerard, then open a terminal on bigpop and type 'sudo service rts2 start'. This will eventually open a new rts2-mon window.~~  You should then set the focus to your desired value in the RTS2 home page as described above.~~
 
-Another option for determining best focus is to use a script developed by T. E. Pickering. It uses one or more images that are far enough out of focus for stars to clearly be donut-shaped. In practice +/- 400-600 focus counts is a good compromise between signal-to-noise, crowding, and mitigating effects of seeing. It is run on ``gerard`` as ``/home/rts2obs/conda/bin/mont4k_focus.py`` and its usage is:
+The best option for determining the best focus is to use a script developed by T. E. Pickering. It uses one or more images that are far enough out of focus for stars to clearly be donut-shaped. 
+
+To use Pickering's script click on the TCS GUI link at the bottom left of the web app. This will open the web based TCS GUI. On the bottom left of this GUI click the on button. You can now enter coordinates by hand. You need to find a field with enough stars in it for the script to work. I find that a field just outside the Milky Way works best. To enter coordinates in the TCS GUI type the RA and Dec in the section labeled "TCS Equatorial Request (Next Position)" then hit enter. You will notice that the next position at the top changes. Then click on the Move Next W/ PEC button in the box on the right. The telescope should start to move. Once the Telescope has arrived take a test image by clicking on the Test Image button on the rts2 web app. If there are sufficient stars (> 10), click the Focus Run button. RTS2 should take two images and store them on gerard at /home/rts2obs/focus1.fits and /home/rts2obs/focus2.fits. 
+
+To run Pickering's script in a terminal on gerard type 
+```
+cd ~
+source ~/conda/bin/activate
+/home/rts2obs/conda/bin/mont4k_focus.py -i focus1.fits  -e focus2.fits
+```
+
+In practice +/- 400-600 focus counts is a good compromise between signal-to-noise, crowding, and mitigating effects of seeing. It is run on ``gerard`` as ``/home/rts2obs/conda/bin/mont4k_focus.py`` and its usage is:
 ```
 rts2obs@gerard:~$ /home/rts2obs/conda/bin/mont4k_focus.py --help
 usage: mont4k_focus.py [-h] [--intra INTRA [INTRA ...]]
