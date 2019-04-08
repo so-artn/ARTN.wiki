@@ -59,6 +59,8 @@ source ~/conda/bin/activate
 /home/rts2obs/conda/bin/mont4k_focus.py -i focus1.fits  -e focus2.fits
 ```
 
+Below is a better description of how Pickering's script works. 
+
 In practice +/- 400-600 focus counts is a good compromise between signal-to-noise, crowding, and mitigating effects of seeing. It is run on ``gerard`` as ``/home/rts2obs/conda/bin/mont4k_focus.py`` and its usage is:
 ```
 rts2obs@gerard:~$ /home/rts2obs/conda/bin/mont4k_focus.py --help
