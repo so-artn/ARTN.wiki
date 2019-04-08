@@ -41,7 +41,7 @@ Sand worked on the [ARTN Equipment Needs and Budget](https://docs.google.com/doc
 
 Scott has reworked things so that we no longer have to fiddle with the 'After Flats' button.  That will need to be tested on sky during the next run.
 
-Feb 19, 2019
+**Feb 19, 2019**
 
 Scott is working on infrastructure to link up with Phil's ARTN Observation Request Portal.
 
@@ -66,7 +66,7 @@ wind-driven snow. Perhaps the snow on the surrounding trees has melted today.
 
 Night of Feb 20, 2019 (from Phil Daly):
 
-Night of Feb 20, 2019
+**Night of Feb 20, 2019**
 
 
 Comments by PND: bigpop does not support the new ARTN ORP as seemlessly as we
@@ -94,7 +94,7 @@ Scott & Phil are doing further integration work of AORP and ARTN-61 on the mount
 
 
 
-March 30th, 2019
+**March 30th, 2019**
 
 Continued work by Scott trying to figure out why the camera driver fails. Tonight the camera driver never really failed, but the executor failed often. I ran both the camera driver and executor in their own terminal. The executor would crash with a memory allocation when it was switching between targets. I installed valgind (a c/c++ debugger) to track down the malloc error, but the executor worked flawlessly after that. Very difficult bug to track down. 
 
@@ -106,3 +106,8 @@ As I see it we have three main issues with RTS2 and nightly operation.
 
 I think 2 and 3 are related or maybe they are the same thing. I have another engineering night next weekend (April 7th.) I will continue this work then 
 
+**April 7th 2019**
+
+I worked with Petr on the executor and camera driver crashes. Executor never crashed but eventually the camera driver did. Petr found a buffer overload in the camera driver and fixed it.
+
+Since then I have been running a queue and no crashes (as of 11pm). 
