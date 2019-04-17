@@ -111,3 +111,14 @@ I think 2 and 3 are related or maybe they are the same thing. I have another eng
 I worked with Petr on the executor and camera driver crashes. Executor never crashed but eventually the camera driver did. Petr found a buffer overload in the camera driver and fixed it.
 
 Since then I have been running a queue and no crashes (as of 11pm). 
+
+**April 17th 2019**
+
+Scott S is working on opening/shutting the dome with RTS2.
+
+P. Daly is working on the DNA -- Data notification agent.
+
+Dave S has uploaded some candidates to AORP via the file upload form.
+
+Dave S has updated the 'Putting objects in the queue' section of the wiki.
+
