@@ -94,7 +94,7 @@ Just using one side of focus or the other tends to overshoot the best-focus, but
 
 Phil Daly has now developed the [ARTN Observer Request Portal (AORP)](http://scopenet.as.arizona.edu:7500).
 
-The easiest thing to do is to go there and register an account.  From there, one can put objects directly in the queue via a web form, or by using a file upload.
+The easiest thing to do is to go there and register an account.  From there, one can put objects directly in the queue via a web form, or by using a file upload.  Here is an example of a viable file upload for the current version of AORP: [here.](https://github.com/bjweiner/ARTN/blob/master/AORP_upload/aztec_objects.csv)
 
 
 <!--- An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
