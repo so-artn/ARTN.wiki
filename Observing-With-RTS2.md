@@ -91,7 +91,13 @@ INFO - Median best-focus position = 2632.5522474346003
 Just using one side of focus or the other tends to overshoot the best-focus, but using images from each side averages that out to produce a more accurate result. Work is ongoing to improve this calibration. This best-focus value can then be set in the RTS2 home page as described above.
 
 ### Putting Objects in the Queue
-An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
+
+Phil Daly has now developed the [ARTN Observer Request Portal (AORP)](scopenet.as.arizona.edu:7500).
+
+The easiest thing to do is to go there and register an account.  From there, one can put objects directly in the queue via a web form, or by using a file upload.
+
+
+<!--- An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Screen%20Shot%202018-09-22%20at%208.22.23%20PM.png)
 
@@ -100,6 +106,7 @@ This will then display all of the objects in the SuperLotis queue.  Again change
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Screen%20Shot%202018-09-22%20at%208.31.50%20PM.png)
 
 You can also put targets into the queue 'by hand', but it is a little clunky.  First, click on the Queue Manager tab, and click the 'Edit' button.  A new screen will come up, and you can click on the 'Add New' button.  Fill in the form with the target name and coordinates, and the observations you want.  You can specify multiple filters if you keep clicking update.  You will have to re-fill in the 'Amount' field, but everything still works, just keep going.  Once you are done, click 'Update' a final time.  Click on the Queue Manager in the top right of the page again, and then hit the 'Display' button.  Again, the 'Amount' will be blank.  If this looks alright, just hit the 'Populate RTS2 Queue' button.  Give it a moment, and then you can return to the RTS2 Home page, and watch the magic happen!
+--->
 
 ## Restarts
 
