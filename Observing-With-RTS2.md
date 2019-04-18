@@ -48,7 +48,7 @@ INDI panel and find the best one). Then restart RTS2 control of the telescope."
 
 
 
-The best option for determining the best focus is to use a script developed by T. E. Pickering. It uses one or more images that are far enough out of focus for stars to clearly be donut-shaped. 
+The best option for determining the best focus is to use a script developed by T. E. Pickering. It uses one or more images that are far enough out of focus for stars to clearly be donut-shaped. Note, you cannot run the focus script until the ON dusk button changes to ON night.  If you run the process below before then, RTS2 will not let it happen, and it will do flats plus darks instead.
 
 To use Pickering's script click on the TCS GUI link at the bottom left of the web app. This will open the web based TCS GUI. On the bottom left of this GUI click the on button. You can now enter coordinates by hand. You need to find a field with enough stars in it for the script to work. I find that a field just outside the Milky Way works best. To enter coordinates in the TCS GUI type the RA and Dec in the section labeled "TCS Equatorial Request (Next Position)" then hit enter. You will notice that the next position at the top changes. Then click on the Move Next W/ PEC button in the box on the right. The telescope should start to move. Once the Telescope has arrived take a test image by clicking on the Test Image button on the rts2 web app. If there are sufficient stars (> 10), click the Focus Run button. RTS2 should take two images and store them on gerard at /home/rts2obs/focus1.fits and /home/rts2obs/focus2.fits. 
 
