@@ -29,7 +29,7 @@ flat_path = "%b/%N/skyflats/%f"
 dark_path = "%b/%N/darks/%f"
 ```
 
-%b is the base directory, e.g. /home/rts2obs/rts2images
+%b is the base directory, e.g. /home/rts2obs/rts2images , and
 %N is the date.
 
 For the most part this means that objects in a queue will be stored in 
