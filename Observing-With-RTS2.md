@@ -9,7 +9,7 @@ On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user r
 On AZCAM computer (bigccd), double click StartMont4K icon, and then select configuration number 2 -- this is the special RTS2 instance of Azcam and please only use this.  Check the Instrument tab, and make sure the 'Enable Instrument' button is clicked.  Also, under Telescope, 'Enable Telescope'. It is essential to do this before starting RTS2. Clicking the Enable Instrument and Telescope buttons tells AzCam to write important keywords (filter, telescope RA/Dec, etc) into the image header.  To put in the header keywords appropriate for RTS2, click on the 'Preferences' button and go to the bottom of the newly opened GUI.  Set the image header file to 'FitsTemplate_mont4k_rts2.txt'.  This will be very necessary on the first night of an ARTN run.
 
 
-On gerard, simply click on the 'Start Everything' button. A bunch of windows will pop up including the RTS2 home page in the web browser. The web browser takes a couple of minutes to come online.  Log into the RTS2 HOME page with the username/password provided. The RTS2 home page may at first say it cannot connect. Wait a few seconds and hit refresh on the web browser.
+On gerard, simply click on the 'Start Everything' button. A bunch of windows will pop up including the RTS2 home page in the web browser. The web browser takes a couple of minutes to come online.  Log into the RTS2 HOME page with the username/password provided. The RTS2 home page may at first say it cannot connect. W0 Driver get back to this.  Wait a few seconds and hit refresh on the web browser.
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/start_everything.png)
 
