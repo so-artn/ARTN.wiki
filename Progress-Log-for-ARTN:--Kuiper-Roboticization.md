@@ -122,3 +122,9 @@ Dave S has uploaded some candidates to AORP via the file upload form.
 
 Dave S has updated the 'Putting objects in the queue' section of the wiki.
 
+**May 16th 2019**
+
+P. Daly is working on incorporating nonsidereal tracking into the AORP database.
+
+S. Swindell is working on automating focus during start of night operations.
+
