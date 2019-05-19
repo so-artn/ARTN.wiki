@@ -128,3 +128,6 @@ P. Daly is working on incorporating nonsidereal tracking into the AORP database.
 
 S. Swindell is working on automating focus during start of night operations.
 
+**May 18th 2019**
+
+Fixed problem with dark. Merged Kuiper changes to upstream RTS2 and run the upstream RTS2.
