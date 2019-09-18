@@ -17,7 +17,7 @@ Another window that pops up is a window with Big buttons that say Cancel and Sta
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Start_Stop_button.png)
 
-Start the RTS2 system by going to the RTS2 web app and clicking on the 'Hard Off' button and choosing 'on' on the pull down.  If you have gotten started before twilight, everything should work -- biases should be taken, along with twilight flats.  Move on to the focus sequence below.
+Start the RTS2 system by going to the RTS2 web app and clicking on the 'Hard Off' button and choosing 'on' on the pull down.  If you have gotten started before twilight, everything should work -- biases should start about 10 minutes before evening flats
 
 
 <!--- Now move back to gerard and your rts2 login there.
