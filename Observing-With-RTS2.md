@@ -43,7 +43,7 @@ Four icons have been created to help with rts2 startup, and should be clicked on
 
 
 ### Focusing
-A decent value to assert at the beginning of the night is 2400, and this is our recommendation until the focus script is fixed (there are currently AZCAM issues).  ~~You can adjust the focus using the F0 tab in rts2-mon. Hit tab to switch to the pane with the variables, use the arrow key to get to FOC_TAR (which should have a W to the left to indicate writable), hit return, and enter the desired value (a little text entry box may appear to type this in)~~ You can adjust focus on the RTS2 home page by entering the desired value in the box next to the "Focus Pos" label. 
+A decent value to assert at the beginning of the night is 2400).  ~~You can adjust the focus using the F0 tab in rts2-mon. Hit tab to switch to the pane with the variables, use the arrow key to get to FOC_TAR (which should have a W to the left to indicate writable), hit return, and enter the desired value (a little text entry box may appear to type this in)~~ You can adjust focus on the RTS2 home page by entering the desired value in the box next to the "Focus Pos" label. 
 
 [//]: # "Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
 check focus in the conventional way (take several images stepping the focus control with the
