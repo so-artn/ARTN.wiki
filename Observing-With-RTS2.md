@@ -49,6 +49,7 @@ We use the script developed by T. E. Pickering. It uses one or more images that 
 
 To use Pickering's script click on the TCS GUI link at the bottom left of the web app. This will open the web based TCS GUI. On the bottom left of this GUI click the on button. You can now enter coordinates by hand. You need to find a field with enough stars in it for the script to work (look here: [Standard stars](http://james.as.arizona.edu/~psmith/61inch/ATLAS/tableA.html)). I find that a field just outside the Milky Way works best. To enter coordinates in the TCS GUI type the RA and Dec in the section labeled "TCS Equatorial Request (Next Position)" then hit enter. You will notice that the next position at the top changes. Then click on the Move Next W/ PEC button in the box on the right. The telescope should start to move. Once the Telescope has arrived take a test image by clicking on the Test Image button on the rts2 web app. If there are sufficient stars (> 10), click the Focus Run button. 
 
+This will take two exposures on both sides of the focus, compute the focus using the Pickering algorithm, and then assert the new focus value.  We recommend taking a 'test image' using the button on the RTS2 status page to check the focus.  Then you are done.  Nice focus!
 
 <!--- RTS2 should take two images and store them on gerard at /home/rts2obs/focus1.fits and /home/rts2obs/focus2.fits. 
 
