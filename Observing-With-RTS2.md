@@ -99,7 +99,7 @@ Phil Daly has now developed the [ARTN Observer Request Portal (AORP)](http://sco
 
 The easiest thing to do is to go there and register an account.  From there, one can put objects directly in the queue via a web form, or by using a file upload.  Here is an example of a viable file upload for the current version of AORP: [here.](https://github.com/bjweiner/ARTN/blob/master/AORP_upload/aztec_objects.csv)
 
-Now, as the observer, it is your job to take things from AORP, and send them to the queue.  Bring up the AORP web site and login as an administrator.  The username and password are on the white board in red marker.  Once logged in, click on 'View Observation Request(s)'.  This will display all of the available requests.  Click on the eye.
+Now, as the observer, it is your job to take things from AORP, and send them to the queue.  Bring up the AORP web site and login as an administrator.  The username and password are on the white board in red marker.  Once logged in, click on 'View Observable Request(s)'.  If you are in a pinch, go to 'Vie All Requests'.  This will display all of the available requests.  Click on the eye to put things in the queue.
 
 <!--- An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
 
@@ -120,7 +120,7 @@ Note that if you restart RTS2 to get out of a bad state, you will likely have to
 
 **What if the ds9 image viewer does not appear during initial dark frames at beginning of night?**
 
-**Answer:** I dunno.  Soon.
+**Answer:** For now this is normal.  Ds9 should start popping up once flats and then science objects get taken.
 
 If your images are coming back with just '512' pixel values: First hit the On button in the RTS2 Home page and go to off.  Wait for the exposure to finish.  And then go over to the AzCam window and hit the Reset button along the left column.  Go back to RTS2 and hit On again and you should be good to go.
 
