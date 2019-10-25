@@ -2,7 +2,10 @@ Updated as of May 2019
 
 Please try to have the setup process done roughly 40 min before the start of twilight so that flat fields can potentially be taken.  RTS2 will try to start twilight flats when the sun is a few degrees below the horizon, so a few minutes after sunset.
 
-If it is the beginning of the night, follow the instructions here to open the telescope:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=public:catalinas:bigelow:kuiper_61:operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.  If you must recenter the dome using the box on the south wall, now is a good time to do that (you will still need to initialize the dome after you do this on the Start/Cancel button that comes up after starting up RTS2).
+The start of the night is slightly different now.  Fill the dewar, of course.  At the beginning of the night, make sure to recenter the dome using the box on the south wall.  The only thing you need to manually open is the wind screen, as the dome and mirror cover are now opened on the 'start everything button' which we will describe below.
+
+<!-- If it is the beginning of the night, follow the instructions here to open the telescope:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=public:catalinas:bigelow:kuiper_61:operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.  If you must recenter the dome using the box on the south wall, now is a good time to do that (you will still need to initialize the dome after you do this on the Start/Cancel button that comes up after starting up RTS2).
+-->
 
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
 
