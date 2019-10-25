@@ -118,6 +118,10 @@ Note that if you restart RTS2 to get out of a bad state, you will likely have to
 
 ## Troubleshooting
 
+**What if the ds9 image viewer does not appear during initial dark frames at beginning of night?**
+
+**Answer:** I dunno.  Soon.
+
 If your images are coming back with just '512' pixel values: First hit the On button in the RTS2 Home page and go to off.  Wait for the exposure to finish.  And then go over to the AzCam window and hit the Reset button along the left column.  Go back to RTS2 and hit On again and you should be good to go.
 
 ## End of night shut down.
