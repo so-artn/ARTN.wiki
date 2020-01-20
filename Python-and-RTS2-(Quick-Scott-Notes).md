@@ -1,11 +1,15 @@
 ### Source Code
 
 Much of the python code used with RTS2 can be found [here](https://github.com/srswinde/rts2solib/) use the py3 branch.
-
+Locally you can find rts2solib on bigartn in the path: 
+```
+/home/rts2obs/git-clones/rts2solib
+```
+They are executed in /etc/rts2/target
 Important RTS2 Scripts are:
-1. [](https://github.com/srswinde/rts2solib/blob/py3/scripts/rts2-testimage)
-2. [](https://github.com/srswinde/rts2solib/blob/py3/scripts/rts2-focusing)
-3. [](https://github.com/srswinde/rts2solib/blob/py3/scripts/targetscript.py)
+1. [test-image](https://github.com/srswinde/rts2solib/blob/py3/scripts/rts2-testimage)
+2. [focus script](https://github.com/srswinde/rts2solib/blob/py3/scripts/rts2-focusing)
+3. [targetscript.py](https://github.com/srswinde/rts2solib/blob/py3/scripts/targetscript.py)
 
 
 ## Shell On bigartn
