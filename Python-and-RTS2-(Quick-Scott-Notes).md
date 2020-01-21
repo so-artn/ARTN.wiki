@@ -19,3 +19,6 @@ rts2-targetinfo <RTS2ID> # list info for target
 rts2-queue # see what in the queue currently
 ```
 
+## Start button of doom
+
+[source](https://github.com/so-mops/gui-tools/blob/master/saferts2.py)
