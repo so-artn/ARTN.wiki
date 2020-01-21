@@ -22,3 +22,15 @@ rts2-queue # see what is in the queue currently
 ## Start button of doom
 
 There is a TK python GUI that contains the start night button and facilities to open the mirror cover and dome. You can find that source [here](https://github.com/so-mops/gui-tools/blob/master/saferts2.py)
+
+## Notes on relationship between rts2solib and AORP. 
+
+The main target database is housed on scopenet. You can access it via the [ORP webpage](https://scopenet.as.arizona.edu/orp/). You can also push targets to the RTS2 queue running on kuiper. Pushing the target to RTS2 does two things:
+1. Tells RTS2 the RA and Dec of the Target
+2. Maps the ORP target database entry to the RTS2 database. 
+
+When RTS2 queue's up the object, The [target script](https://github.com/so-mops/rts2solib/blob/master/scripts/targetscript.py) will grab the rts2_json column of the target row. This column has the filter info, number of exposures and length of integration. 
+
+The target script uses to rts2solib modules to talk to the RTS2 database and the ORP database. They are 
+1. [sotargets.py](https://github.com/so-mops/rts2solib/blob/master/rts2solib/sotargets.py) to talk to the RTS2 database. This is done VIA the rts2 API. 
+2. [orp_mappings.py](https://github.com/so-mops/rts2solib/blob/master/rts2solib/db/orp_mappings.py) to talk to the ORP database.
