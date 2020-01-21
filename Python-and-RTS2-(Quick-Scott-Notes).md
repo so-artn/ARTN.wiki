@@ -1,4 +1,4 @@
-### Source Code
+## rts2solib Scripts
 
 Much of the python code used with RTS2 can be found [here](https://github.com/srswinde/rts2solib/).
 Locally you can find rts2solib on bigartn in the path: 
