@@ -1,6 +1,6 @@
 ### Source Code
 
-Much of the python code used with RTS2 can be found [here](https://github.com/srswinde/rts2solib/) use the py3 branch.
+Much of the python code used with RTS2 can be found [here](https://github.com/srswinde/rts2solib/).
 Locally you can find rts2solib on bigartn in the path: 
 ```
 /home/rts2obs/git-clones/rts2solib
@@ -16,9 +16,9 @@ Important RTS2 Scripts are:
 ```
 rts2-targetlist # list all RTS2 targets in DB
 rts2-targetinfo <RTS2ID> # list info for target
-rts2-queue # see what in the queue currently
+rts2-queue # see what is in the queue currently
 ```
 
 ## Start button of doom
 
-[source](https://github.com/so-mops/gui-tools/blob/master/saferts2.py)
+There is a TK python GUI that contains the start night button and facilities to open the mirror cover and dome. You can find that source [here](https://github.com/so-mops/gui-tools/blob/master/saferts2.py)
