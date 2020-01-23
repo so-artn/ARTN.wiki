@@ -11,6 +11,7 @@ Important RTS2 Scripts are:
 2. [focus script](https://github.com/srswinde/rts2solib/blob/py3/scripts/rts2-focusing)
 3. [targetscript.py](https://github.com/srswinde/rts2solib/blob/py3/scripts/targetscript.py)
 
+The "Start Everything" script is also stored on the rts2solib repository. It starts RTS2 and the web interface. Currently it is run from gerard but may move one day soon. 
 
 ## Shell On bigartn
 ```
