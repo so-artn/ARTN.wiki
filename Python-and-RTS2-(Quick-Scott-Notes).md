@@ -24,6 +24,9 @@ rts2-queue # see what is in the queue currently
 
 There is a TK python GUI that contains the start night button and facilities to open the mirror cover and dome. You can find that source [here](https://github.com/so-mops/gui-tools/blob/master/saferts2.py)
 
+## The RTS2 Web interface
+The ARTN observer at the 61" uses a web based GUI to monitor and control RTS2. The source code for the webapp can be found [here](https://github.com/so-mops/ARTN_RTS2_Proj)
+
 ## Notes on relationship between rts2solib and AORP. 
 
 The main target database is housed on scopenet. You can access it via the [ORP webpage](https://scopenet.as.arizona.edu/orp/). You can also push targets to the RTS2 queue running on kuiper. Pushing the target to RTS2 does two things:
