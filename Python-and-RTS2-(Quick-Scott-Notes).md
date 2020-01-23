@@ -38,3 +38,9 @@ When RTS2 queue's up the object, The [target script](https://github.com/so-mops/
 The target script uses to rts2solib modules to talk to the RTS2 database and the ORP database. They are 
 1. [sotargets.py](https://github.com/so-mops/rts2solib/blob/master/rts2solib/sotargets.py) to talk to the RTS2 database. This is done VIA the rts2 API. 
 2. [orp_mappings.py](https://github.com/so-mops/rts2solib/blob/master/rts2solib/db/orp_mappings.py) to talk to the ORP database.
+
+## The ARTN focus script 
+
+ARTN users use the [T.E Pickering focus module](https://github.com/tepickering/ARTNfocus) to automatically obtain focus. Users start a focus run from a button on the RTS2 web GUI. This act runs an [RTS2 script](https://github.com/so-mops/rts2solib/blob/master/scripts/rts2-focusing). This script calls the the TE Pickering script using subprocess. 
+
+**NOTE** The TE Pickering script runs inside a conda environment which is separate from the rts2solib python environment. It would be good if these environments were merged. 
