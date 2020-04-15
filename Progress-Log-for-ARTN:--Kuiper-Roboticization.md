@@ -41,7 +41,7 @@ Sand worked on the [ARTN Equipment Needs and Budget](https://docs.google.com/doc
 
 Scott has reworked things so that we no longer have to fiddle with the 'After Flats' button.  That will need to be tested on sky during the next run.
 
-Feb 19, 2019
+**Feb 19, 2019**
 
 Scott is working on infrastructure to link up with Phil's ARTN Observation Request Portal.
 
@@ -64,7 +64,14 @@ All in all, some stuff was accomplished during a questionable night. Please be v
 windy (15+ mph), blowing snow might be an issue....and we have to close when it is "snowing in the dome" due to 
 wind-driven snow. Perhaps the snow on the surrounding trees has melted today. 
 
+<<<<<<< HEAD
 Night of Feb 20, 2019
+=======
+Night of Feb 20, 2019 (from Phil Daly):
+
+**Night of Feb 20, 2019**
+
+>>>>>>> e666ff0c9284f4a6477badee7cdee4e33a22ce1d
 
 Comments by PND: bigpop does not support the new ARTN ORP as seemlessly as we
 would like. My code uses Python 3.7 (because of f-strings) and bigpop only
@@ -75,6 +82,10 @@ it's astronomer-facing and designed to support multiple telescopes. Nominally
 we can run one downtown and one at each telescope as, ultimately, they talk
 to a database. Comments welcome.
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> e666ff0c9284f4a6477badee7cdee4e33a22ce1d
 So, I ran the code on my laptop which was fine. There was some shenanigans
 with credentials to access RTS2 which was resolved. The /orp/observe page was 
 updated to include links to RTS2 via Scott's example script. The page return 
@@ -84,3 +95,49 @@ sometime next week - day-time testing is fine. All other ARTN ORP routes
 worked fine.  All in all, good solid progress towards implementing new 
 functionality for ARTN.
 
+<<<<<<< HEAD
+=======
+Day of March 7, 2019
+
+Scott & Phil are doing further integration work of AORP and ARTN-61 on the mountain.
+
+
+
+**March 30th, 2019**
+
+Continued work by Scott trying to figure out why the camera driver fails. Tonight the camera driver never really failed, but the executor failed often. I ran both the camera driver and executor in their own terminal. The executor would crash with a memory allocation when it was switching between targets. I installed valgind (a c/c++ debugger) to track down the malloc error, but the executor worked flawlessly after that. Very difficult bug to track down. 
+
+As I see it we have three main issues with RTS2 and nightly operation.
+
+1. AzCam gives an initialization error whenever RTS2 is restarted
+2. Camera driver crashes.
+3. Executor crashes. 
+
+I think 2 and 3 are related or maybe they are the same thing. I have another engineering night next weekend (April 7th.) I will continue this work then 
+
+**April 7th 2019**
+
+I worked with Petr on the executor and camera driver crashes. Executor never crashed but eventually the camera driver did. Petr found a buffer overload in the camera driver and fixed it.
+
+Since then I have been running a queue and no crashes (as of 11pm). 
+
+**April 17th 2019**
+
+Scott S is working on opening/shutting the dome with RTS2.
+
+P. Daly is working on the DNA -- Data notification agent.
+
+Dave S has uploaded some candidates to AORP via the file upload form.
+
+Dave S has updated the 'Putting objects in the queue' section of the wiki.
+
+**May 16th 2019**
+
+P. Daly is working on incorporating nonsidereal tracking into the AORP database.
+
+S. Swindell is working on automating focus during start of night operations.
+
+**May 18th 2019**
+
+Fixed problem with dark. Merged Kuiper changes to upstream RTS2 and run the upstream RTS2.
+>>>>>>> e666ff0c9284f4a6477badee7cdee4e33a22ce1d

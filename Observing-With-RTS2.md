@@ -1,23 +1,26 @@
-Updated as of Nov 22, 2018
+Updated as of May 2019
 
 Please try to have the setup process done roughly 40 min before the start of twilight so that flat fields can potentially be taken.  RTS2 will try to start twilight flats when the sun is a few degrees below the horizon, so a few minutes after sunset.
 
-If it is the beginning of the night, follow the instructions here to open the telescope:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=61_tcs_ng_operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.  If you must recenter the dome using the box on the south wall, now is a good time to do that (you will still need to initialize the dome after you do this on the Start/Cancel button that comes up after starting up RTS2).
+The start of the night is slightly different now.  Fill the dewar, of course.  At the beginning of the night, make sure to recenter the dome using the box on the south wall.  The only thing you need to manually open is the wind screen, as the dome and mirror cover are now opened on the 'start everything button' which we will describe below.
+
+<!-- If it is the beginning of the night, follow the instructions here to open the telescope:(https://lavinia.as.arizona.edu/~tscopewiki/doku.php?id=public:catalinas:bigelow:kuiper_61:operating_notes#start_of_a_normal_night_of_observing). Make sure to only follow the instructions in the 'Start of a Normal Night of Observing' section, and then return here.  If you must recenter the dome using the box on the south wall, now is a good time to do that (you will still need to initialize the dome after you do this on the Start/Cancel button that comes up after starting up RTS2).
+-->
 
 On gerard, if it is logged in as Kuiper 61" Observer, log out.  Log in as user rts2obs using the same password.
 
 On AZCAM computer (bigccd), double click StartMont4K icon, and then select configuration number 2 -- this is the special RTS2 instance of Azcam and please only use this.  Check the Instrument tab, and make sure the 'Enable Instrument' button is clicked.  Also, under Telescope, 'Enable Telescope'. It is essential to do this before starting RTS2. Clicking the Enable Instrument and Telescope buttons tells AzCam to write important keywords (filter, telescope RA/Dec, etc) into the image header.  To put in the header keywords appropriate for RTS2, click on the 'Preferences' button and go to the bottom of the newly opened GUI.  Set the image header file to 'FitsTemplate_mont4k_rts2.txt'.  This will be very necessary on the first night of an ARTN run.
 
 
-On gerard, simply click on the 'Start Everything' button. A bunch of windows will pop up including the RTS2 home page in the web browser. Log into the RTS2 HOME page with the username/password provided. The RTS2 home page may at first say it cannot connect. Wait a few seconds and hit refresh on the web browser.
+On gerard, simply click on the 'Start Everything' button. A bunch of windows will pop up including the RTS2 home page in the web browser. The web browser takes a couple of minutes to come online.  Log into the RTS2 HOME page with the username/password provided. The RTS2 home page may at first say it cannot connect. Wait a few seconds and hit refresh on the web browser.
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/start_everything.png)
 
-Another window that pops up is a window with Big buttons that say Cancel and Start/End Night. You will use the Start/End of Night button to enable the telescope and also turn Auto Dome ON and initialize the dome. First, hit the 'Init Dome' button (this initializes the dome position that you tweaked upstairs).  Then hit Start of Night, which takes care of all other telescope and autodome tasks.   Conversely, the End of Night button will turn Auto Dome off, stow the telescope and will disable the telescope (completing all these tasks will take a while).  
+Another window that pops up is a window with Big buttons that say Cancel and Start/End Night. There are also 'Open Mirror Cover' and 'Open Dome' buttons.  You will use the Start/End of Night button to enable the telescope and also turn Auto Dome ON and initialize the dome. First, open the dome with the appropriate button, and then the mirror cover.  Then hit the 'Init Dome' button (this initializes the dome position that you tweaked upstairs).  Then hit Start Night, which takes care of all other telescope and autodome tasks.   Conversely, the End of Night button will turn Auto Dome off, stow the telescope and will disable the telescope (completing all these tasks will take a while).  Also push the Close Mirror Cover and Close Dome buttons at the end of the night.
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Start_Stop_button.png)
 
-Start the RTS2 system by clicking on the 'Hard Off' button and choosing 'on' on the pull down.  ~~Wait until the biases and flats are done, and then press the After Flat Settings button~~ After Flats button is no longer necessary.  
+Start the RTS2 system by going to the RTS2 web app and clicking on the 'Hard Off' button and choosing 'on' on the pull down.  If you have gotten started before twilight, everything should work -- biases should start about 10 minutes before evening flats
 
 
 <!--- Now move back to gerard and your rts2 login there.
@@ -40,18 +43,65 @@ Four icons have been created to help with rts2 startup, and should be clicked on
 
 
 ### Focusing
-A decent value to assert at the beginning of the night is 2400, and this is our recommendation until the focus script is fixed (there are currently AZCAM issues).  ~~You can adjust the focus using the F0 tab in rts2-mon. Hit tab to switch to the pane with the variables, use the arrow key to get to FOC_TAR (which should have a W to the left to indicate writable), hit return, and enter the desired value (a little text entry box may appear to type this in)~~ You can adjust focus on the RTS2 home page by entering the desired value in the box next to the "Focus Pos" label. 
+A decent value to assert at the beginning of the night is 2400. You can adjust focus on the RTS2 home page by entering the desired value in the box next to the "Focus Pos" label. 
 
-[//]: # "Currently focusing still has to be done by hand. Stop RTS2 and go to a star field and 
-check focus in the conventional way (take several images stepping the focus control with the
-INDI panel and find the best one). Then restart RTS2 control of the telescope."
+We use the script developed by T. E. Pickering. It uses one or more images that are far enough out of focus for stars to clearly be donut-shaped. Note, you cannot run the focus script until the ON dusk button changes to ON night.  If you run the process below before then, RTS2 will not let it happen, and it will do flats plus darks instead.
 
-Unfortunately, you must do a focus run outside of RTS2(Scott is working on this). To do this move the telescope to a handy focus field (you may need xephem for this) and restart AzCam in normal mode by typing 1 at the prompt. Change the rootname field in AzCam preferences to "/home/rts2obs/data" then, double click on the AzCam console on the desktop.  In the very blue AzCam console type focus.run. It should then ask you for the focus run parameter e.g. 7 exposures, focus step of 50, 75 pixel shift between exposures. Set the Mont4k exposure window to image type 'object', exp time 15 sec (for example on a blank field). Before you start the script, set the initial value using the Focus Pos on the RTS2 home page, or set it within xephem. For example, if you set the initial value to 2250 and do a loop of 7 exposures with step=50, the loop will be centered at 2400.  You can analyze the image on gerard using IRAF/imexam. The pixel shift between the last 2 steps is larger to let you identify the direction of the sequence (the script output mentions this).
+To use Pickering's script click on the TCS GUI link at the bottom left of the web app. This will open the web based TCS GUI. On the bottom left of this GUI click the on button. You can now enter coordinates by hand. You need to find a field with enough stars in it for the script to work (look here: [Standard stars](http://james.as.arizona.edu/~psmith/61inch/ATLAS/tableA.html)). I find that a field just outside the Milky Way works best. To enter coordinates in the TCS GUI type the RA and Dec in the section labeled "TCS Equatorial Request (Next Position)" then hit enter. You will notice that the next position at the top changes. Then click on the Move Next W/ PEC button in the box on the right. The telescope should start to move. Once the Telescope has arrived take a test image by clicking on the Test Image button on the rts2 web app. If there are sufficient stars (> 10), click the Focus Run button. 
 
-After you've done this manual focus run, you will have to restart the camera driver. To do this look at the top right hand side of the RTS2 home page. Here you will see all the camera drivers listed with red circular arrows next to them. **Double** click on the red arrow next to "C0" (the camera driver). ~~you'll have to: exit Azcam and restart it in mode '2' for RTS2; then restart RTS2 to communicate with the camera: hit the 'kill RTS2' button on gerard, then open a terminal on bigpop and type 'sudo service rts2 start'. This will eventually open a new rts2-mon window.~~  You should then set the focus to your desired value in the RTS2 home page as described above.
+This will take two exposures on both sides of the focus, compute the focus using the Pickering algorithm, and then assert the new focus value.  We recommend taking a 'test image' using the button on the RTS2 status page to check the focus.  Then you are done.  Nice focus!
+
+<!--- RTS2 should take two images and store them on gerard at /home/rts2obs/focus1.fits and /home/rts2obs/focus2.fits. 
+
+To run Pickering's script in a terminal on gerard type 
+```
+cd ~
+source ~/conda/bin/activate
+/home/rts2obs/conda/bin/mont4k_focus.py -i focus1.fits  -e focus2.fits
+```
+
+Below is a better description of how Pickering's script works. 
+
+In practice +/- 400-600 focus counts is a good compromise between signal-to-noise, crowding, and mitigating effects of seeing. It is run on ``gerard`` as ``/home/rts2obs/conda/bin/mont4k_focus.py`` and its usage is:
+```
+rts2obs@gerard:~$ /home/rts2obs/conda/bin/mont4k_focus.py --help
+usage: mont4k_focus.py [-h] [--intra INTRA [INTRA ...]]
+                       [--extra EXTRA [EXTRA ...]]
+
+Script to analyze Kuiper-Mont4K images of out-of-focus stars and calculate
+focus corrections.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --intra INTRA [INTRA ...], -i INTRA [INTRA ...]
+                        Intra-focal FITS images to analyze
+  --extra EXTRA [EXTRA ...], -e EXTRA [EXTRA ...]
+                        Extra-focal FITS images to analyze
+```
+While this script does work with a single image, more accurate results are obtained with at least one each of intra and extra focal images. Here is an example of it running with two images:
+```
+rts2obs@gerard:~$ /home/rts2obs/conda/bin/mont4k_focus.py -i rts2focus0017.fits -e rts2focus0013.fits 
+INFO - Averaging focus for 1 intra-focus file:
+DEBUG - Got FOCUS=1992 from header for rts2focus0017.fits
+INFO - rts2focus0017.fits -- best_focus=2656.8359589536058
+INFO - Averaging focus for 1 extra-focus file:
+DEBUG - Got FOCUS=3190 from header for rts2focus0013.fits
+INFO - rts2focus0013.fits -- best_focus=2608.268535915595
+INFO - Median best-focus position = 2632.5522474346003
+```
+Just using one side of focus or the other tends to overshoot the best-focus, but using images from each side averages that out to produce a more accurate result. Work is ongoing to improve this calibration. This best-focus value can then be set in the RTS2 home page as described above.
+--->
+
 
 ### Putting Objects in the Queue
-An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
+
+Phil Daly has now developed the [ARTN Observer Request Portal (AORP)](https://scopenet.as.arizona.edu/orp/login).
+
+The easiest thing to do is to go there and register an account.  From there, one can put objects directly in the queue via a web form, or by using a file upload.  Here is an example of a viable file upload for the current version of AORP: [here.](https://github.com/bjweiner/ARTN/blob/master/AORP_upload/aztec_objects.csv)
+
+Now, as the observer, it is your job to take things from AORP, and send them to the queue.  Bring up the AORP web site and login as an administrator.  The username and password are on the white board in red marker.  Once logged in, click on 'View Observable Request(s)'.  If you are in a pinch, go to 'Vie All Requests'.  This will display all of the available requests.  Click on the eye to put things in the queue.
+
+<!--- An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
 
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Screen%20Shot%202018-09-22%20at%208.22.23%20PM.png)
 
@@ -60,13 +110,22 @@ This will then display all of the objects in the SuperLotis queue.  Again change
 ![](https://github.com/bjweiner/ARTN/blob/master/operation_screenshots/Screen%20Shot%202018-09-22%20at%208.31.50%20PM.png)
 
 You can also put targets into the queue 'by hand', but it is a little clunky.  First, click on the Queue Manager tab, and click the 'Edit' button.  A new screen will come up, and you can click on the 'Add New' button.  Fill in the form with the target name and coordinates, and the observations you want.  You can specify multiple filters if you keep clicking update.  You will have to re-fill in the 'Amount' field, but everything still works, just keep going.  Once you are done, click 'Update' a final time.  Click on the Queue Manager in the top right of the page again, and then hit the 'Display' button.  Again, the 'Amount' will be blank.  If this looks alright, just hit the 'Populate RTS2 Queue' button.  Give it a moment, and then you can return to the RTS2 Home page, and watch the magic happen!
+--->
 
 ## Restarts
 
 Note that if you restart RTS2 to get out of a bad state, you will likely have to reset some variables. If you do a Hard Off and then On from the webpage, you may need to click the After Flats Settings button on the webpage against. If you stop and restart the RTS2 service, you will have to click After Flats, and you also need to reset the focus (F0 > FOC_TAR) to your preferred value.
 
+## Troubleshooting
+
+**What if the ds9 image viewer does not appear during initial dark frames at beginning of night?**
+
+**Answer:** For now this is normal.  Ds9 should start popping up once flats and then science objects get taken.
+
+If your images are coming back with just '512' pixel values: First hit the On button in the RTS2 Home page and go to off.  Wait for the exposure to finish.  And then go over to the AzCam window and hit the Reset button along the left column.  Go back to RTS2 and hit On again and you should be good to go.
+
 ## End of night shut down.
-Once you are done observing, go to the big Start/Stop button.  Click on 'End of Night', and wait until the telescope has stowed, etc.  Then go to the RTS2 web page and switch from the 'On' to 'Off' state.  Then you should be done.  Go upstairs and close the dome, mirror cover, etc like a normal night. Fill the dewar, etc. If it is the last night of ARTN observing, log out of the gerard computer.
+Once you are done observing, go to the big Start/Stop button.  Click on 'End of Night', and wait until the telescope has stowed, etc.  Then go to the RTS2 web page and switch from the 'On' to 'Off' state.  Close the mirror cover then dome with the buttons on the 'End of Night' button.  Then you should be done.  Go upstairs and close the mirror cover like a normal night. Fill the dewar, etc. If it is the last night of ARTN observing, log out of the gerard computer.
 
 # 
 ### Disregard most comments below unless you are in a pinch.
