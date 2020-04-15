@@ -11,5 +11,7 @@ The following diagram shows the old and new directory structures:
 
 ![rts2.png](https://scopenet.as.arizona.edu/orp/static/img/rts2.png)
 
-Directories for new dates are generated each day at noon by a cron-job.
+Directories for new dates are generated each day at noon by a cron-job. Note that as of writing,
+the older directories are still created until a new rsync between the mountain-top and scopenet
+computers is created.
 
