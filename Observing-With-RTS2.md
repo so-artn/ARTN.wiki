@@ -99,7 +99,7 @@ Phil Daly has now developed the [ARTN Observer Request Portal (AORP)](https://sc
 
 The easiest thing to do is to go there and register an account.  From there, one can put objects directly in the queue via a web form, or by using a file upload.  Here is an example of a viable file upload for the current version of AORP: [here.](https://github.com/bjweiner/ARTN/blob/master/AORP_upload/aztec_objects.csv)
 
-Now, as the observer, it is your job to take things from AORP, and send them to the queue.  Bring up the AORP web site and login as an administrator.  The username and password are on the white board in red marker.  Once logged in, click on 'View Observable Request(s)'.  If you are in a pinch, go to 'Vie All Requests'.  This will display all of the available requests.  Click on the eye to put things in the queue.
+Now, as the observer, it is your job to take things from AORP, and send them to the queue.  Bring up the AORP web site and login as an administrator.  The username and password are on the white board in red marker.  Once logged in, click on 'View Observable Request(s)'.  If you are in a pinch, go to 'View All Requests'.  This will display all of the available requests.  Click on the eye to put things in the queue.
 
 <!--- An easy thing to do is read in the SuperLotis queue.  First, click on the 'Queue Manager' tab on the RTS2 Home Page.  Then change to the 'lotisweb.queue' pull down choice, and hit the 'Read Lotis Queue from web' button.
 
