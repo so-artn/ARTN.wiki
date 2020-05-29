@@ -1,4 +1,4 @@
-# Remote Observing 05/29/2020
+# Remote Observing 05-29-2020
 A very successful remote observing session with CJ. 
 
 Seriously, great job everyone. All praise needs to be directed to you all and especially Scott.
