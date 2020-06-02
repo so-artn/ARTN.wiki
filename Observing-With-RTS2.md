@@ -1,6 +1,6 @@
 Updated as of June 2020
 
-**Note this page is in the process of being updated and simplified**
+**Note this page is in the process of being updated and simplified.**
 **A version of this simplified instruction manual can be found here, and is being actively edited:**
 [Google docs link](https://docs.google.com/document/d/1vqPNbRmc-1qAgISs3Gy-2lv0MY8-TWIClKsU9VOcGUM/edit?usp=sharing)
 
